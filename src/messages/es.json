@@ -1,0 +1,628 @@
+{
+ "meta": {
+  "titleDefault": "Encuentre a su familia y sus raíces etíopes",
+  "description": "Un servicio independiente de búsqueda familiar y reencuentro después de la adopción, con sede en Adís Abeba, Etiopía. Dirigido por su fundador, Sisay Tilahun, desde 2009."
+ },
+ "common": {
+  "city": "Adís Abeba, Etiopía",
+  "founded": "15 de febrero de 2009",
+  "established": "Fundado el {date}",
+  "skip": "Ir al contenido",
+  "home": "Inicio",
+  "homeLabel": "Ethiopian Family Search, inicio",
+  "startSearch": "Iniciar una búsqueda",
+  "startShort": "Empezar",
+  "requestReview": "Solicitar una revisión gratuita",
+  "whatsappMessage": "Escríbanos por WhatsApp",
+  "email": "Correo electrónico",
+  "contact": "Contacto",
+  "language": "Idioma",
+  "breadcrumb": "Ruta de navegación",
+  "sending": "Enviando…"
+ },
+ "header": {
+  "main": "Navegación principal",
+  "menu": "Menú",
+  "close": "Cerrar el menú",
+  "testimonials": "Testimonios",
+  "blog": "Blog"
+ },
+ "sections": {
+  "about": {
+   "label": "Sobre nosotros",
+   "intro": "Quiénes somos, cómo empezó este trabajo en 2009 y qué lo guía."
+  },
+  "services": {
+   "label": "Servicios",
+   "intro": "Desde la primera revisión de documentos hasta seguir en contacto años después de un reencuentro."
+  },
+  "how-it-works": {
+   "label": "Cómo funciona",
+   "intro": "Cómo empieza una búsqueda, cómo se lleva a cabo y qué puede esperar en el camino."
+  },
+  "for-families": {
+   "label": "Para las familias",
+   "intro": "Orientación escrita para personas adoptadas, familias adoptivas y familias biológicas en Etiopía."
+  },
+  "our-standards": {
+   "label": "Nuestros principios",
+   "intro": "Cómo tratamos la información personal, las preguntas difíciles y las decisiones de todas las personas implicadas."
+  },
+  "partnerships": {
+   "label": "Colaboraciones",
+   "intro": "Para organizaciones, profesionales y personas que quieren colaborar con nosotros."
+  }
+ },
+ "home": {
+  "title": "Encuentre la familia, la historia\ny las *raíces* que ha estado buscando.",
+  "sub": "Ayudamos a personas adoptadas de Etiopía, familias adoptivas y familias biológicas a buscarse, reencontrarse y seguir en contacto.",
+  "cta": "Solicitar una primera revisión gratuita",
+  "how": "Cómo funciona una búsqueda",
+  "scroll": "Su familia · Sus raíces · Su historia",
+  "scrollLabel": "Ir al contenido de la página",
+  "slides": [
+   {
+    "alt": "Una familia reunida en un jardín de Etiopía, con una madre mayor con chal blanco a su lado",
+    "caption": "Un reencuentro con la familia de nacimiento"
+   },
+   {
+    "alt": "Personas adoptadas y familias con ropa tradicional delante de casas con techo de paja",
+    "caption": "Personas adoptadas en un viaje a los orígenes"
+   },
+   {
+    "alt": "Una gran familia extensa reunida bajo los árboles",
+    "caption": "Una familia encontrada gracias a una búsqueda"
+   },
+   {
+    "alt": "Un grupo en viaje a los orígenes delante de un muro pintado con un mapa de Etiopía",
+    "caption": "Visitantes en un viaje a los orígenes"
+   },
+   {
+    "alt": "Una familia numerosa delante de su casa en una ladera de tierra roja",
+    "caption": "De visita en casa de una familia"
+   }
+  ],
+  "pathsEyebrow": "Por dónde empezar",
+  "pathsTitle": "¿Cuál es su *punto de partida?*",
+  "pathsText": "Cada búsqueda es diferente. Empiece por la orientación escrita para usted y después cuéntenos lo que sabe.",
+  "discover": "Saber más",
+  "paths": [
+   {
+    "tag": "Personas adoptadas",
+    "who": "Me adoptaron en Etiopía",
+    "text": "No necesita conocer toda su historia para empezar. Un nombre, una fecha, una fotografía o un pueblo pueden ser un punto de partida.",
+    "alt": "Una persona adoptada y dos visitantes sentados junto a un muro de raíces, en un antiguo portal de piedra"
+   },
+   {
+    "tag": "Familias adoptivas",
+    "who": "Somos una familia adoptiva",
+    "text": "Acompañe las preguntas de su hijo o hija a su propio ritmo, a partir de los documentos de adopción que ya tiene.",
+    "alt": "Una familia adoptiva delante de la escalinata de un edificio público en Etiopía"
+   },
+   {
+    "tag": "Familias en Etiopía",
+    "who": "Somos una familia en Etiopía",
+    "text": "Si busca a un hijo, una hija o un familiar que fue adoptado en el extranjero, le escucharemos y le diremos con honestidad si podemos ayudarle.",
+    "alt": "Una madre con su marido y sus hijos delante de una pared pintada de azul"
+   }
+  ],
+  "badge": "años de búsquedas familiares",
+  "seal": "250+ búsquedas · 15+ países · 30+ reencuentros",
+  "sealLabel": "Más de 250 búsquedas, 15 países y 30 reencuentros",
+  "collageAlts": [
+   "Sisay Tilahun, fundador de Ethiopian Family Search, de pie entre las plantas de una ladera verde",
+   "Personas adoptadas y familias con ropa tradicional delante de casas con techo de paja",
+   "Una familia y los ancianos del pueblo reunidos delante de una casa de barro"
+  ],
+  "welcomeEyebrow": "Desde el 15 de febrero de 2009",
+  "welcomeTitle": "Le damos la bienvenida a *Ethiopian Family Search*",
+  "welcomeText": "Ethiopian Family Search (EFS) es un servicio privado e independiente de búsqueda de familias biológicas con sede en Adís Abeba, Etiopía. Ayudamos a personas adoptadas de Etiopía y a familias adoptivas a buscar a padres biológicos, hermanos y otros familiares en toda Etiopía.",
+  "welcomeMore": "Sabemos que detrás de cada búsqueda hay preguntas personales, recuerdos e historias que esperan ser descubiertos. Nuestro enfoque combina el conocimiento local, la información disponible y las investigaciones sobre el terreno para ayudar a encontrar vínculos familiares.",
+  "welcomeStory": "Todo empezó en 2009, cuando dos familias españolas pidieron ayuda a Sisay Tilahun para encontrar a las familias biológicas de sus hijos. Pidió prestada una vieja cámara de carrete y viajó al sur, a la zona de Sidama. Desde entonces ha habido más de 250 búsquedas, y todavía hoy lee personalmente cada solicitud.",
+  "welcome": [
+   {
+    "title": "Primera revisión gratuita",
+    "text": "Sin cuota de inscripción y sin obligación de continuar."
+   },
+   {
+    "title": "Búsquedas sobre el terreno",
+    "text": "Ciudades, pueblos y kebeles en casi todas las regiones."
+   },
+   {
+    "title": "16+ idiomas",
+    "text": "Amárico, afaan oromoo, tigriña, sidaama y otros."
+   },
+   {
+    "title": "Ética y confidencialidad",
+    "text": "No se presiona a nadie para que haya contacto. Su información es confidencial."
+   }
+  ],
+  "story": "Leer la historia de Sisay",
+  "journey": "Nuestra trayectoria de 17 años",
+  "questions": {
+   "eyebrow": "¿De dónde vengo?",
+   "title": "¿Preguntas sobre sus *raíces etíopes?*",
+   "text": "Tarde o temprano, muchas personas adoptadas empiezan a hacerse preguntas sobre sus orígenes y su familia biológica.",
+   "list": ["¿Quiénes son mis padres biológicos?", "¿Siguen vivos?", "¿Dónde nacieron y dónde viven?", "¿Tengo hermanos o hermanas?", "¿Cómo era mi vida antes de la adopción?", "¿Cuál es la historia de mi familia biológica?"],
+   "note": "Estas preguntas son una parte importante de descubrir la propia identidad y comprender la historia familiar.",
+   "cta": "Iniciar su búsqueda"
+  },
+  "servicesEyebrow": "Qué hacemos",
+  "servicesTitle": "Apoyo en *cada paso*",
+  "viewServices": "Ver todos los servicios",
+  "service": "Servicio {n}",
+  "ourServices": "Nuestros servicios",
+  "explore": "Descubrir más",
+  "unsureTitle": "¿No sabe cuál necesita?",
+  "unsureText": "La mayoría de las búsquedas utilizan varios servicios con el tiempo. Cuéntenos su situación y le sugeriremos por dónde empezar.",
+  "askReview": "Pedir una revisión gratuita",
+  "processEyebrow": "El proceso",
+  "processTitle": "Cómo funciona *una búsqueda*",
+  "processText": "Un proceso cuidadoso que se adapta a la información que tiene. Nada de pago empieza hasta que se hayan explicado los próximos pasos.",
+  "tabs": {
+   "label": "Pasos de una búsqueda",
+   "step": "Paso {n} de {total}",
+   "next": "Paso siguiente",
+   "first": "Empezar por el primer paso",
+   "all": "Los diez pasos"
+  },
+  "phases": [
+   {
+    "title": "Consulta gratuita",
+    "text": "Díganos a quién busca y qué sabe ya. No hay cuota de inscripción ni obligación alguna.",
+    "detail": "Un nombre, una fecha, una fotografía o un pueblo pueden bastar para empezar. Sisay lee personalmente cada solicitud.",
+    "alt": "Sisay con una persona adoptada y su familia delante de un muro con la palabra Etiopía tallada en letras ge’ez"
+   },
+   {
+    "title": "Revisión de documentos",
+    "text": "Estudiamos nombres, fechas, lugares y grafías de sus documentos para encontrar un punto de partida razonable.",
+    "detail": "Si no lo hay, se lo decimos con honestidad en lugar de vender una búsqueda.",
+    "alt": "Unas manos con un bolígrafo revisan antiguas fotografías familiares sobre una hoja de notas"
+   },
+   {
+    "title": "Investigación sobre el terreno",
+    "text": "Sisay viaja a ciudades, pueblos y kebeles y habla con familiares, vecinos y ancianos.",
+    "detail": "Cada pista se sigue con cuidado y respeto, en el idioma local.",
+    "alt": "Ancianos y familiares sentados alrededor de una mesa en una casa de pueblo"
+   },
+   {
+    "title": "Resultados verificados",
+    "text": "Sabrá qué se ha confirmado y qué sigue siendo incierto.",
+    "detail": "Cuando se encuentra a la familia, les ayudamos a comunicarse, a conocerse y a seguir en contacto, a un ritmo cómodo para todos.",
+    "alt": "Una persona adoptada y su familia de visita con familiares etíopes en un reencuentro"
+   }
+  ],
+  "different": {
+   "eyebrow": "Qué esperar",
+   "title": "Cada búsqueda familiar es *diferente*",
+   "lead": "No hay dos búsquedas iguales. Algunas pueden avanzar en días o semanas, mientras que otras pueden llevar meses o más, según la información disponible, el lugar y las circunstancias.",
+   "text": "Aunque la información sea limitada, distintas pistas pueden ofrecer puntos de partida para seguir investigando. Comprendemos la importancia de cada búsqueda y tratamos cada caso con atención individual, paciencia y confidencialidad.",
+   "link": "Qué esperar de una búsqueda"
+  },
+  "impactEyebrow": "Nuestro impacto",
+  "impactTitle": "Diecisiete años *sobre el terreno*",
+  "impactText": "Detrás de cada número hay una persona, una familia y una historia.",
+  "regionsLabel": "Adónde nos han llevado las búsquedas",
+  "regionsNote": "«Gambela es la única región de Etiopía que no he visitado personalmente para una búsqueda familiar».",
+  "wordsEyebrow": "Qué dicen las familias",
+  "wordsTitle": "Familias de más de 15 países confían en nosotros",
+  "wordsText": "Familias adoptivas y personas adoptadas en Estados Unidos, España, Francia, Irlanda y otros países.",
+  "wordsAll": "Leer todos los testimonios",
+  "wordsPrev": "Testimonios anteriores",
+  "wordsNext": "Testimonios siguientes",
+  "promisesEyebrow": "Con qué puede contar",
+  "promisesTitle": "Nuestro compromiso con las *familias*",
+  "promisesText": ["Creemos que la búsqueda de familiares debe realizarse con honestidad, sensibilidad y respeto hacia todas las personas implicadas. Nuestro objetivo no es solo localizar a los familiares biológicos, sino también respetar sus deseos, su privacidad y sus decisiones durante toda la búsqueda.", "Cada posible vínculo familiar merece una atención cuidadosa, un tratamiento responsable y una verificación adecuada."],
+  "promisesMore": "Lea nuestros [principios de ética y protección](ethics)",
+  "closing": {
+   "title": "La historia de su familia etíope *quizá espera ser descubierta*",
+   "text": "Tanto si empieza ahora a hacerse preguntas sobre sus orígenes etíopes como si lleva años buscando, Ethiopian Family Search le invita a dar el siguiente paso.",
+   "start": "Iniciar su búsqueda",
+   "contact": "Contáctenos"
+  },
+  "quote": "«Este trabajo no consistía simplemente en encontrar a una persona o una dirección. Se trataba de ayudar a las personas a entender de dónde venían».",
+  "quoteBy": "Sisay Tilahun, fundador"
+ },
+ "stats": [
+  {
+   "value": "17+",
+   "label": "años",
+   "detail": "de búsquedas familiares y vínculos recuperados en Etiopía desde el 15 de febrero de 2009."
+  },
+  {
+   "value": "250+",
+   "label": "casos",
+   "detail": "búsquedas relacionadas con la adopción y consultas de clientes coordinadas."
+  },
+  {
+   "value": "30+",
+   "label": "reencuentros",
+   "detail": "familias acompañadas personalmente en reencuentros en persona en Etiopía."
+  },
+  {
+   "value": "25+",
+   "label": "vínculos que continúan",
+   "detail": "familias a las que seguimos apoyando con mensajes, fotografías, paquetes y videollamadas."
+  },
+  {
+   "value": "15+",
+   "label": "países",
+   "detail": "desde Estados Unidos, España, Italia e Irlanda hasta Australia, Canadá y los Emiratos Árabes Unidos."
+  },
+  {
+   "value": "16+",
+   "label": "idiomas etíopes",
+   "detail": "entre ellos amárico, tigriña, afaan oromoo, sidaama, wolaytta, hadiyya y gumuz."
+  }
+ ],
+ "regions": [
+  "Amhara",
+  "Benishangul-Gumuz",
+  "Etiopía Central",
+  "Harari",
+  "Oromia",
+  "Sidama",
+  "Etiopía del Sur",
+  "Región de los Pueblos del Suroeste de Etiopía",
+  "Tigray",
+  "Adís Abeba",
+  "Dire Dawa"
+ ],
+ "promises": [
+  {
+   "title": "La primera revisión es gratuita",
+   "text": "Sin cuota de inscripción y sin obligación. Miramos lo que tiene antes de que se pague nada."
+  },
+  {
+   "title": "Le decimos con honestidad qué es posible",
+   "text": "Si no hay un punto de partida razonable, lo decimos en lugar de vender una búsqueda."
+  },
+  {
+   "title": "No se presiona a nadie para que haya contacto",
+   "text": "Encontrar a la familia no obliga a nadie a comunicarse ni a conocerse. Cada persona marca su propio ritmo."
+  },
+  {
+   "title": "Las familias biológicas nunca pagan",
+   "text": "El apoyo continuo de traducción y comunicación no les cuesta nada."
+  }
+ ],
+ "testimonials": [
+  {
+   "quote": "Nos impresionaron de verdad la honestidad, el esfuerzo y la comunicación de Sisay durante todo el proceso.",
+   "name": "Una familia adoptiva",
+   "country": "Estados Unidos"
+  },
+  {
+   "quote": "Sisay hizo mucho más de lo que esperábamos por nuestra familia.",
+   "name": "Emily y Mike",
+   "country": "Estados Unidos"
+  },
+  {
+   "quote": "Estamos muy felices de haberlos encontrado y recomendamos de corazón a Sisay a cualquiera que quiera buscar a su familia de nacimiento.",
+   "name": "Anne y Vincent",
+   "country": "Irlanda"
+  },
+  {
+   "quote": "Sisay ha respondido con mucha eficiencia a todas nuestras preguntas y siempre ha estado disponible.",
+   "name": "Eduardo",
+   "country": "España"
+  },
+  {
+   "quote": "Sisay es un hombre atento, trabajador y ético que ofrece servicios muy valiosos a las familias adoptivas internacionales.",
+   "name": "Kelly",
+   "country": "Estados Unidos"
+  },
+  {
+   "quote": "El proceso de adopción está lleno de miedos, dudas y preguntas sin respuesta.",
+   "name": "Una familia adoptiva",
+   "country": "Estados Unidos"
+  },
+  {
+   "quote": "Hace unos dias hemos vuelto del viaje de nuestras vidas.",
+   "name": "Maria",
+   "country": "España",
+   "lang": "es"
+  },
+  {
+   "quote": "Siempre quise saber de los orígenes de mi hijo. Localice la dirección de Sisay y le envíe un e-mail…",
+   "name": "Nuria",
+   "country": "España",
+   "lang": "es"
+  }
+ ],
+ "testimonialsPage": {
+  "title": "En sus propias palabras",
+  "description": "Palabras de personas adoptadas y familias que buscaron sus raíces etíopes con Ethiopian Family Search.",
+  "lede": "Familias de Estados Unidos, España, Francia e Irlanda hablan de su búsqueda con Sisay. Los nombres aparecen tal como las familias los firmaron.",
+  "translated": "Los testimonios escritos en otros idiomas se han traducido al español.",
+  "shareEyebrow": "Comparta su historia",
+  "shareTitle": "¿Ha hecho una búsqueda *con nosotros?*",
+  "shareText": "Si quiere compartir su experiencia, [envíenos un mensaje](contact). No se publica nada sin su permiso, y usted decide cómo aparece su nombre."
+ },
+ "blog": {
+  "title": "Diario",
+  "description": "Historias, orientación y noticias del trabajo de búsqueda familiar en Etiopía.",
+  "lede": "Historias sobre el terreno, orientación para familias que se preparan para una búsqueda y noticias de Etiopía.",
+  "related": "Páginas relacionadas",
+  "more": "Más artículos",
+  "soon": "Próximamente",
+  "emptyTitle": "Los primeros artículos *están en camino.*",
+  "emptyText": "Mientras tanto, estas páginas responden a las preguntas más frecuentes de las familias:",
+  "starters": [
+   "El proceso de búsqueda, paso a paso",
+   "Qué esperar, incluidos los costes",
+   "Preguntas frecuentes",
+   "Nuestra trayectoria de 17 años"
+  ]
+ },
+ "contactPage": {
+  "description": "Contacte con Ethiopian Family Search en Adís Abeba por WhatsApp, teléfono o correo electrónico.",
+  "eyebrow": "Póngase en contacto",
+  "kicker": "No necesita saber exactamente qué preguntar.",
+  "lede": "Cuéntenos qué sabe y qué espera encontrar, y le explicaremos qué puede ser posible.",
+  "photo": "Adís Abeba",
+  "reach": "Contáctenos directamente",
+  "quickest": "WhatsApp · la respuesta más rápida",
+  "emailAlt": "Correo electrónico (alternativo)",
+  "phone": "Teléfono",
+  "based": "Sede",
+  "formTitle": "Envíe un *mensaje*",
+  "formNote": "¿Quiere iniciar una búsqueda? Use el [formulario de solicitud de búsqueda](request). Contiene las preguntas que nos ayudan a revisar su caso. Para cualquier otra cosa, escriba aquí."
+ },
+ "contactForm": {
+  "name": "Su nombre",
+  "as": "Escribo como",
+  "options": [
+   "Persona adoptada",
+   "Una familia adoptiva",
+   "Familia biológica",
+   "Organización o profesional",
+   "Persona que quiere apoyar",
+   "Otro"
+  ],
+  "message": "Mensaje",
+  "send": "Enviar mensaje",
+  "badEmail": "Introduzca un correo electrónico como nombre@example.com.",
+  "missing": "Escriba su nombre, su correo electrónico y su mensaje.",
+  "notConnected": "El formulario aún no está conectado. Escríbanos por correo electrónico o WhatsApp.",
+  "sent": "Mensaje enviado. Le responderemos por correo electrónico.",
+  "failed": "No se ha podido enviar su mensaje. Inténtelo de nuevo o contáctenos por correo electrónico o WhatsApp."
+ },
+ "searchForm": {
+  "progress": "Progreso del formulario",
+  "steps": [
+   "Sobre usted",
+   "A quién busca",
+   "Qué tiene"
+  ],
+  "relationships": [
+   "Me adoptaron en Etiopía",
+   "Somos una familia adoptiva",
+   "Somos una familia biológica en Etiopía",
+   "Represento a una organización",
+   "Otra situación"
+  ],
+  "looking": [
+   "Madre biológica",
+   "Padre biológico",
+   "Hermanos o hermanas",
+   "Abuelos u otros familiares",
+   "Lugar o pueblo de nacimiento",
+   "Aún no lo sé"
+  ],
+  "docs": [
+   "Expediente o documentos de adopción",
+   "Certificado de nacimiento",
+   "Documentos judiciales o legales",
+   "Documentos del orfanato o de los cuidadores",
+   "Documentos de la agencia de adopción",
+   "Documentos del kebele",
+   "Cartas o informes anuales",
+   "Fotografías",
+   "Información de búsquedas anteriores",
+   "Muy poco o nada todavía"
+  ],
+  "previous": [
+   "No",
+   "Sí",
+   "No lo sé"
+  ],
+  "name": "Su nombre completo",
+  "phone": "WhatsApp o teléfono",
+  "optional": "(opcional)",
+  "country": "País en el que vive",
+  "who": "¿Qué le describe mejor?",
+  "lookingLabel": "¿A quién o qué le gustaría encontrar? Elija todas las opciones que correspondan.",
+  "names": "Nombres que conoce",
+  "namesHint": "(personas, apellidos, grafías de sus documentos)",
+  "places": "Lugares que conoce",
+  "placesHint": "(ciudad, pueblo, woreda, kebele, región)",
+  "years": "Año de nacimiento o de adopción",
+  "yearsHint": "(si lo sabe)",
+  "previousLabel": "¿Ha habido una búsqueda anterior?",
+  "docsLabel": "¿Qué documentos o información tiene? No necesita tenerlos todos.",
+  "message": "¿Hay algo más que quiera que sepamos?",
+  "messageHint": "Qué espera encontrar o entender, sus preguntas, cualquier dato de sus documentos…",
+  "attach": "No adjunte documentos aquí. Cuando respondamos, le explicaremos cómo enviar copias.",
+  "consent": "Entiendo que mi información es confidencial y se usa únicamente para revisar mi caso.",
+  "back": "Atrás",
+  "continue": "Continuar",
+  "send": "Enviar mi solicitud",
+  "chooseOption": "Elija la opción que mejor le describa.",
+  "confirmConsent": "Confirme que entiende cómo se usa su información.",
+  "needed": "{field}: lo necesitamos para poder responderle.",
+  "failed": "No se ha podido enviar su solicitud. Compruebe su conexión e inténtelo de nuevo, o contáctenos por correo electrónico o WhatsApp.",
+  "doneTitle": "Gracias. Su solicitud se ha enviado.",
+  "doneText": "Sisay la leerá personalmente y le responderá por correo electrónico o WhatsApp. Si necesita añadir algo, escriba a [{email}](mail)."
+ },
+ "page": {
+  "toForm": "Ir al formulario de solicitud",
+  "impactGlance": "Nuestro impacto de un vistazo",
+  "sectionPages": "{section}: páginas",
+  "pages": "{n} páginas",
+  "readMore": "Leer más",
+  "founder": "Fundador, Ethiopian Family Search",
+  "more": "Más en esta sección",
+  "previous": "Anterior",
+  "next": "Siguiente",
+  "onThisPage": "En esta página",
+  "railTitle": "Primera revisión gratuita",
+  "railText": "Cuéntenos lo que sabe. Le explicaremos con honestidad qué puede ser posible.",
+  "requestEyebrow": "Solicitud de búsqueda",
+  "requestTitle": "Solicite una *primera revisión gratuita*",
+  "requestText": "Tres pasos cortos. Comparta lo que sabe, aunque solo sea un nombre, una fecha o una fotografía. Sisay lee personalmente cada solicitud.",
+  "ticks": [
+   "Sin cuota de inscripción",
+   "Sin obligación de continuar",
+   "Su información es confidencial"
+  ],
+  "requestAlt": "¿Prefiere hablar antes? [Escríbanos por WhatsApp](whatsapp) o a [{email}](mail)."
+ },
+ "faq": {
+  "label": "Buscar en las preguntas",
+  "placeholder": "Por ejemplo: coste, reencuentro, documentos",
+  "none": "No hay preguntas que coincidan. [Pregúntenos directamente](contact)."
+ },
+ "cta": {
+  "eyebrow": "Inicie su búsqueda",
+  "title": "La historia de su familia, *a su ritmo*",
+  "text": "Cuéntenos lo que sabe, aunque solo sea un nombre, una fecha o una fotografía. La primera revisión es gratuita, y le explicaremos con honestidad qué puede ser posible."
+ },
+ "footer": {
+  "askTitle": "¿Tiene preguntas antes de empezar?",
+  "askText": "Sisay Tilahun lee personalmente cada mensaje. Preguntar no cuesta nada.",
+  "contactUs": "Contáctenos",
+  "services": {
+   "title": "Servicios",
+   "links": [
+    "Búsqueda de la familia de nacimiento",
+    "Apoyo en el reencuentro",
+    "Viajes a los orígenes",
+    "Reconexión",
+    "Traducción"
+   ]
+  },
+  "discover": {
+   "title": "Descubrir",
+   "links": [
+    "Quiénes somos",
+    "El fundador",
+    "Nuestra trayectoria de 17 años",
+    "El proceso de búsqueda",
+    "Testimonios",
+    "Blog"
+   ]
+  },
+  "families": {
+   "title": "Familias",
+   "links": [
+    "Para personas adoptadas",
+    "Para familias adoptivas",
+    "Para familias biológicas",
+    "Preguntas",
+    "Trabaje con nosotros",
+    "Apoye nuestro trabajo"
+   ]
+  },
+  "privacy": "Privacidad",
+  "ethics": "Ética",
+  "built": "Creado por"
+ },
+ "notFound": {
+  "error": "Error 404",
+  "title": "Esta página *no se ha encontrado.*",
+  "text": "Es posible que la dirección cambiara al renovar el sitio. Estas páginas son un buen lugar para continuar:",
+  "faq": "Preguntas frecuentes"
+ },
+ "photos": {
+  "adoption-documents": { "label": "Revisión de documentos", "alt": "Unas manos con un bolígrafo revisan antiguas fotografías familiares sobre una hoja de notas" },
+  "who-we-are": {
+   "label": "Una visita familiar",
+   "alt": "Una familia de visita y sus familiares reunidos en la puerta de una casa en Etiopía"
+  },
+  "about-the-founder": {
+   "label": "Sisay Tilahun",
+   "alt": "Sisay Tilahun, fundador de Ethiopian Family Search, de pie entre las plantas de una ladera verde"
+  },
+  "mission-and-values": {
+   "label": "Un tukul entre plantas de ensete",
+   "alt": "Un tukul con techo de paja rodeado de plantas de ensete en el sur de Etiopía"
+  },
+  "our-journey": {
+   "label": "Una familia delante de su tukul",
+   "alt": "Una familia en la puerta de una gran casa con techo de paja en el campo"
+  },
+  "our-impact": {
+   "label": "Una familia extensa",
+   "alt": "Una gran familia extensa reunida bajo los árboles"
+  },
+  "adoptees": {
+   "label": "Una persona adoptada de visita en Etiopía",
+   "alt": "Una persona adoptada y su familia delante de una alta casa tradicional dorze"
+  },
+  "adoptive-families": {
+   "label": "Una familia adoptiva en Etiopía",
+   "alt": "Una familia adoptiva con su guía delante de una catedral con cúpula en Adís Abeba"
+  },
+  "biological-families": {
+   "label": "Una familia en Etiopía",
+   "alt": "Una familia sentada en el interior de su casa, con los niños delante"
+  },
+  "start-a-search": {
+   "label": "Todo empieza en Etiopía",
+   "alt": "Sisay con una persona adoptada y su familia delante de un muro con la palabra Etiopía tallada en letras ge’ez"
+  },
+  "the-search-process": {
+   "label": "Encuentro con los ancianos",
+   "alt": "Ancianos y familiares sentados alrededor de una mesa en una casa de pueblo"
+  },
+  "what-to-expect": {
+   "label": "Una familia en su casa",
+   "alt": "Una familia delante de su casa de piedra"
+  },
+  "birth-family-search": {
+   "label": "Una familia encontrada gracias a una búsqueda",
+   "alt": "Una familia numerosa delante de su casa en una ladera de tierra roja"
+  },
+  "heritage-trips": {
+   "label": "Una visita a los orígenes",
+   "alt": "Visitantes con ropa tradicional junto a Sisay en una casa cultural de madera"
+  },
+  "reunion-support": {
+   "label": "Un reencuentro familiar",
+   "alt": "Una persona adoptada y su familia de visita con familiares etíopes en un reencuentro, varios con ropa tradicional blanca"
+  },
+  "reconnection-and-communication": {
+   "label": "Seguir en contacto",
+   "alt": "Visitantes y una familia etíope reunidos junto a una valla trenzada"
+  },
+  "translation-and-interpretation": {
+   "label": "Un reencuentro con la familia de nacimiento",
+   "alt": "Una familia reunida en un jardín de Etiopía, con una madre mayor con chal blanco a su lado"
+  },
+  "ethics-and-safeguarding": {
+   "label": "Casas de pueblo",
+   "alt": "Dos casas con techo de paja en un recinto rural"
+  },
+  "privacy-and-confidentiality": {
+   "label": "Pueblo de las tierras altas",
+   "alt": "Una casa con techo de paja en una ladera verde sobre el bosque"
+  },
+  "faq": {
+   "label": "Visitantes en un viaje a los orígenes",
+   "alt": "Un grupo en viaje a los orígenes delante de un muro pintado con un mapa de Etiopía"
+  },
+  "international-partnerships": {
+   "label": "Un grupo en viaje a los orígenes",
+   "alt": "Un grupo en viaje a los orígenes delante de un palacio en un jardín"
+  },
+  "support-our-work": {
+   "label": "De visita en casa de una familia",
+   "alt": "Una familia y los ancianos del pueblo reunidos delante de una casa de barro"
+  },
+  "work-with-us": {
+   "label": "Una familia adoptiva en Etiopía",
+   "alt": "Una familia adoptiva delante de la escalinata de un edificio público en Etiopía"
+  }
+ }
+}
