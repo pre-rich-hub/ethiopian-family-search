@@ -1,8 +1,10 @@
 ---
 title: "Privacy e riservatezza"
+seoTitle: "Privacy e riservatezza"
 nav: "Privacy e riservatezza"
 section: our-standards
 order: 1
+description: "Come trattiamo documenti di adozione, fotografie, storie familiari e recapiti, e quando le informazioni possono essere condivise durante una ricerca."
 ---
 
 Le ricerche familiari coinvolgono informazioni personali, documenti di adozione, storie familiari, fotografie, recapiti e a volte informazioni molto personali sulla vita delle persone.

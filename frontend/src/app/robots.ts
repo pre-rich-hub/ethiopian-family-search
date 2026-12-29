@@ -3,6 +3,7 @@ import { site } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
+/** Open to every crawler, AI assistants included. */
 export default function robots(): MetadataRoute.Robots {
   return { rules: { userAgent: '*', allow: '/' }, sitemap: `${site.url}/sitemap.xml` };
 }

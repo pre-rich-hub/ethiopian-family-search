@@ -1,9 +1,11 @@
 ---
 title: "Was Sie erwartet"
+seoTitle: "Was Sie von einer Suche erwarten können"
 nav: "Was Sie erwartet"
 section: how-it-works
 order: 3
 kicker: "Eine persönliche und sorgfältige Suche"
+description: "Wie lange eine Familiensuche in Äthiopien dauern kann, was sich finden lässt und was niemand garantieren kann. Ehrliche Erwartungen vor dem Beginn."
 ---
 
 Die Suche nach einer äthiopischen leiblichen Familie kann ein langer und zutiefst persönlicher Prozess sein.

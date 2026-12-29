@@ -1,9 +1,10 @@
 ---
 title: "For Adoptive Families"
+seoTitle: "Families Who Adopted From Ethiopia"
 nav: "For Adoptive Families"
 section: for-families
 order: 2
-description: "Adoption can connect a child to a new family while leaving important questions about their earlier life unanswered."
+description: "How adoptive parents can help a child adopted from Ethiopia learn about their origins, starting with the adoption records you already have."
 ---
 
 Adoption can connect a child to a new family while leaving important questions about their earlier life unanswered.

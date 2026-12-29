@@ -1,10 +1,11 @@
 ---
 title: "Reunion Support"
+seoTitle: "Birth Family Reunions in Ethiopia"
 nav: "Reunion Support"
 section: services
 order: 3
 kicker: "Bringing Families Together in Ethiopia"
-description: "After a biological family has been located, meeting in person can be one of the most meaningful moments in an adoptee’s journey."
+description: "Help with a first family meeting in Ethiopia: preparation, transportation, rural travel, translation, cultural guidance and support on the day."
 ---
 
 After a biological family has been located, meeting in person can be one of the most meaningful moments in an adoptee’s journey.

@@ -1,8 +1,10 @@
 ---
 title: "Unsere Arbeit unterstützen"
+seoTitle: "Unsere Arbeit unterstützen"
 nav: "Unsere Arbeit unterstützen"
 section: partnerships
 order: 2
+description: "Ihre Unterstützung kann bei Suche vor Ort, Reisen aufs Land, Übersetzung und dauerhaftem Kontakt zwischen Adoptierten und ihren Familien helfen."
 ---
 
 Seit mehr als 17 Jahren hilft Ethiopian Family Search Adoptierten, Adoptivfamilien und leiblichen Familien, nach Informationen zu suchen, sich mit Verwandten wieder zu verbinden und ihre äthiopischen Wurzeln zu verstehen.

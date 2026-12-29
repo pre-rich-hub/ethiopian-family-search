@@ -1,8 +1,10 @@
 ---
 title: "Privacidad y confidencialidad"
+seoTitle: "Privacidad y confidencialidad"
 nav: "Privacidad y confidencialidad"
 section: our-standards
 order: 1
+description: "Cómo tratamos los documentos de adopción, las fotos, las historias familiares y los datos de contacto, y cuándo puede compartirse información."
 ---
 
 Las búsquedas familiares implican información personal, documentos de adopción, historias familiares, fotografías, datos de contacto y a veces información muy personal sobre la vida de las personas.

@@ -1,9 +1,11 @@
 ---
 title: "Il processo di ricerca"
+seoTitle: "Come si svolge una ricerca in Etiopia"
 nav: "Il processo di ricerca"
 section: how-it-works
 order: 2
 kicker: "Dai documenti alla ricerca sul campo"
+description: "I dieci passi di una ricerca familiare in Etiopia: prima consulenza gratuita, indagine sul campo, risultati verificati e sostegno all’incontro."
 ---
 
 Ogni ricerca di una famiglia biologica etiope è diversa. Alcuni casi cominciano con documenti dettagliati e un luogo di nascita chiaro. Altri possono cominciare solo con un nome, una vecchia fotografia o poche informazioni.

@@ -1,8 +1,10 @@
 ---
 title: "Trabaje con nosotros"
+seoTitle: "Trabajar con nosotros"
 nav: "Trabaje con nosotros"
 section: partnerships
 order: 3
+description: "Estamos abiertos a una colaboración responsable con organizaciones y profesionales que apoyan a personas adoptadas en Etiopía y a sus familias."
 ---
 
 Ethiopian Family Search agradece la colaboración responsable con organizaciones y profesionales que apoyan a personas adoptadas de Etiopía, familias adoptivas y familias biológicas.

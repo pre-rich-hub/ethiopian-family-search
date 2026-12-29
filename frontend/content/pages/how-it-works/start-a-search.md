@@ -1,10 +1,11 @@
 ---
 title: "Start a Search"
+seoTitle: "Start an Ethiopian Birth Family Search"
 nav: "Start a Search"
 section: how-it-works
 order: 1
 kicker: "Begin With a Free Initial Consultation"
-description: "If you are looking for your Ethiopian biological family, the first step is simply to contact us."
+description: "Tell us what you know: a name, a date, a photograph or a village. The first consultation and document review are free, with no obligation."
 ---
 
 If you are looking for your Ethiopian biological family, the first step is simply to contact us.

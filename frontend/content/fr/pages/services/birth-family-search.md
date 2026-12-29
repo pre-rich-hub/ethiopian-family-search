@@ -1,9 +1,11 @@
 ---
 title: "Recherche de la famille de naissance"
+seoTitle: "Recherche de famille biologique en Éthiopie"
 nav: "Recherche de la famille de naissance"
 section: services
 order: 1
 kicker: "Retrouver une famille biologique éthiopienne"
+description: "Nous recherchons parents, frères, sœurs et proches biologiques en Éthiopie, à partir des documents d’adoption et de visites dans les villes et villages."
 ---
 
 Ce service s’adresse aux personnes adoptées d’Éthiopie, aux familles adoptives et aux familles qui recherchent des proches éthiopiens dont elles ont été séparées par l’adoption.

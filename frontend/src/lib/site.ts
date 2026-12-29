@@ -12,6 +12,7 @@ export const site = {
 
 /** Sections in menu order. Their names are in messages/<language>.json; their pages come from content/. */
 export const sectionKeys = ['about', 'services', 'how-it-works', 'for-families', 'our-standards', 'partnerships'] as const;
+export type SectionKey = (typeof sectionKeys)[number];
 
 /*
  * Published testimonials are in messages/<language>.json. These three were excerpts on the previous website and

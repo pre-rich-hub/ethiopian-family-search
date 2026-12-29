@@ -1,9 +1,10 @@
 ---
 title: "International Partnerships"
+seoTitle: "International Partnerships"
 nav: "International Partnerships"
 section: partnerships
 order: 1
-description: "Ethiopian Family Search works with organizations and professionals outside Ethiopia who support Ethiopian adoptees, adoptive families, and biological families."
+description: "How organizations and professionals outside Ethiopia can work with us to support Ethiopian adoptees, adoptive families and biological families."
 ---
 
 Ethiopian Family Search works with organizations and professionals outside Ethiopia who support Ethiopian adoptees, adoptive families, and biological families.

@@ -1,9 +1,11 @@
 ---
 title: "Traduction et interprétation"
+seoTitle: "Traduction amharique pour les familles"
 nav: "Traduction et interprétation"
 section: services
 order: 4
 kicker: "Relier les familles au-delà des langues"
+description: "Traduction entre l’anglais, l’amharique et d’autres langues éthiopiennes pour les lettres, messages, appels et rencontres familiales."
 ---
 
 Retrouver une famille biologique n’est souvent que le début d’un lien pour la vie. Cependant, les différences de langue et la distance peuvent rendre la communication difficile entre les personnes adoptées et leurs proches biologiques éthiopiens.

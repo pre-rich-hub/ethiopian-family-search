@@ -1,8 +1,10 @@
 ---
 title: "Für leibliche Familien"
+seoTitle: "Adoptierte Angehörige im Ausland finden"
 nav: "Für leibliche Familien"
 section: for-families
 order: 3
+description: "Für äthiopische Eltern und Angehörige, die ein im Ausland adoptiertes Kind suchen: wann wir helfen können und wann wir es ehrlich gesagt nicht können."
 ---
 
 Wenn Sie als äthiopische leibliche Mutter, leiblicher Vater, Bruder, Schwester, Großelternteil oder Verwandter ein Familienmitglied suchen, das durch Adoption von Ihnen getrennt wurde, haben Sie vielleicht viele Fragen.

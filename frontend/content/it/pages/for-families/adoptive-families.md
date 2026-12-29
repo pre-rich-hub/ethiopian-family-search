@@ -1,8 +1,10 @@
 ---
 title: "Per le famiglie adottive"
+seoTitle: "Famiglie che hanno adottato in Etiopia"
 nav: "Per le famiglie adottive"
 section: for-families
 order: 2
+description: "Come i genitori adottivi possono aiutare un figlio adottato in Etiopia a conoscere le proprie origini, partendo dai documenti di adozione che hanno già."
 ---
 
 L’adozione può unire un bambino a una nuova famiglia, lasciando però senza risposta domande importanti sulla sua vita precedente.

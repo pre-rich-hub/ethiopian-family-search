@@ -1,8 +1,10 @@
 ---
 title: "Chi siamo"
+seoTitle: "Chi siamo"
 nav: "Chi siamo"
 section: about
 order: 1
+description: "Un servizio privato indipendente ad Addis Abeba che cerca le famiglie biologiche delle persone adottate dall’Etiopia. Non siamo un’agenzia di adozione."
 ---
 
 Ethiopian Family Search è un servizio privato indipendente con sede ad Addis Abeba, in Etiopia. Aiutiamo le persone adottate dall’Etiopia, le famiglie adottive e le famiglie biologiche a trovarsi, a conoscere la propria storia familiare, a ricongiungersi e a restare in contatto.

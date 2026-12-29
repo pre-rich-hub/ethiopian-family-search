@@ -3,10 +3,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import PageHero from '@/components/layout/PageHero';
 import CtaBand from '@/components/layout/CtaBand';
+import JsonLd from '@/components/ui/JsonLd';
 import Icon from '@/components/ui/Icon';
 import Toc from '@/components/article/Toc';
 import { fromParams } from '@/lib/dict';
-import { alternates, loc } from '@/lib/i18n';
+import { loc } from '@/lib/i18n';
+import { pageGraph, pageMeta, postNode } from '@/lib/seo';
 import { formatDate, getPage, getPosts, headingsOf, renderMarkdown } from '@/lib/content';
 import { heroPhoto } from '@/lib/photos';
 
@@ -20,9 +22,10 @@ export function generateStaticParams(): { slug: string }[] {
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
-  const { lang, slug } = await fromParams(params);
+  const { lang, slug, t } = await fromParams(params);
   const post = getPosts(lang).find((p) => p.slug === slug);
-  return post ? { title: post.title, description: post.excerpt, alternates: alternates(lang, `/blog/${slug}/`) } : {};
+  if (!post) return {};
+  return pageMeta({ lang, href: `/blog/${slug}/`, title: post.title, description: post.excerpt, photo: post.photo ? heroPhoto(t, post.photo) : undefined, published: post.date });
 }
 
 export default async function PostPage({ params }: { params: Promise<Params> }) {
@@ -38,6 +41,12 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
 
   return (
     <>
+      <JsonLd
+        graph={[
+          ...pageGraph({ lang, t, href: `/blog/${slug}/`, title: post.title, description: post.excerpt, photo, crumbs: [{ href: loc(lang, '/blog/'), label: t.header.blog }] }),
+          postNode(lang, `/blog/${slug}/`, post, photo?.src),
+        ]}
+      />
       <PageHero lang={lang} t={t} title={post.title} eyebrow={formatDate(post.date, lang)} lede={post.excerpt} crumbs={[{ href: loc(lang, '/blog/'), label: t.header.blog }]} photo={photo} />
       <div className="wrap layout layout--post">
         <article className="article">

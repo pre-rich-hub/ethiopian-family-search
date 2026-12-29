@@ -90,6 +90,16 @@ The host's virus scanner rejects small zips that contain only a few `.js` files.
 
 A copy also runs at https://ethiopian-family-search.vercel.app (`vercel deploy --prod` inside `frontend/`).
 
+## Search engines and AI assistants
+
+- `src/lib/seo.ts` builds titles, descriptions, share cards and schema.org data for every page.
+- Page titles for search results (`seoTitle`) and descriptions are at the top of each file in `content/`; those of the homepage,
+  menu sections, blog, contact and testimonials are under `seo` in `src/messages/<language>.json`.
+- `/llms.txt` and `/llms-full.txt` (`src/lib/llms.ts`) are plain-text versions of the site for AI assistants.
+- "Common questions" on a page repeats answers from the FAQ page; `CommonQuestions.tsx` lists which ones.
+- A new page photo also needs a 1200 x 630 version in `public/photos/og/`.
+- `npm run check:seo` checks all built pages. Run it after `npm run build:static`.
+
 ## The old .net address
 
 `next.config.ts` sends every page of ethiopianfamilysearch.net to the same page on .com. It takes effect in the Vercel project

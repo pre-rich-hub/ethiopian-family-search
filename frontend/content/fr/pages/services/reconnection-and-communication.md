@@ -1,9 +1,11 @@
 ---
 title: "Reprise de contact et communication"
+seoTitle: "Renouer avec sa famille éthiopienne"
 nav: "Reprise de contact et communication"
 section: services
 order: 2
 kicker: "Accompagner les familles avant, pendant et après les retrouvailles"
+description: "Une fois la famille retrouvée, nous aidons pour les messages, lettres, photos, appels vidéo et traductions afin que chacun puisse garder le contact."
 ---
 
 Retrouver une famille biologique est une étape importante de la recherche. Renouer avec des proches, se rencontrer en personne et rester en contact ensuite peut avoir tout autant de sens.

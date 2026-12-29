@@ -1,9 +1,11 @@
 ---
 title: "Le déroulement d’une recherche"
+seoTitle: "Comment se déroule une recherche familiale"
 nav: "Le déroulement d’une recherche"
 section: how-it-works
 order: 2
 kicker: "Des documents à la recherche sur le terrain"
+description: "Les dix étapes d’une recherche familiale en Éthiopie : première consultation gratuite, enquête sur le terrain, résultats vérifiés et retrouvailles."
 ---
 
 Chaque recherche de famille biologique éthiopienne est différente. Certains dossiers commencent avec des documents détaillés et un lieu de naissance précis. D’autres commencent avec seulement un nom, une vieille photo ou quelques informations.

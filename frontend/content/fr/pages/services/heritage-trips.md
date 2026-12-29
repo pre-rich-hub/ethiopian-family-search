@@ -1,9 +1,11 @@
 ---
 title: "Voyages aux origines pour les personnes adoptées"
+seoTitle: "Voyage aux origines en Éthiopie"
 nav: "Voyages aux origines"
 section: services
 order: 5
 kicker: "Comprendre vos racines éthiopiennes"
+description: "Visitez votre lieu de naissance en Éthiopie avec un accompagnement local, des rencontres familiales, une traduction et un soutien culturel."
 ---
 
 Pour beaucoup de personnes adoptées, retrouver sa famille biologique n’est qu’une partie de la compréhension de son histoire.

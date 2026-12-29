@@ -1,8 +1,10 @@
 ---
 title: "Mission et valeurs"
+seoTitle: "Notre mission et nos valeurs"
 nav: "Mission et valeurs"
 section: about
 order: 4
+description: "Nous aidons les personnes adoptées d’Éthiopie, les familles adoptives et les familles biologiques à trouver des informations fiables et à renouer avec respect."
 ---
 
 ## Notre mission

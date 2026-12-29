@@ -1,9 +1,11 @@
 ---
 title: "Apoyo en el reencuentro"
+seoTitle: "Reencuentros familiares en Etiopía"
 nav: "Apoyo en el reencuentro"
 section: services
 order: 3
 kicker: "Reunir a las familias en Etiopía"
+description: "Ayuda para el primer encuentro en Etiopía: preparación, transporte, viajes rurales, traducción, orientación cultural y apoyo ese mismo día."
 ---
 
 Una vez localizada la familia biológica, conocerse en persona puede ser uno de los momentos más significativos en el camino de una persona adoptada.

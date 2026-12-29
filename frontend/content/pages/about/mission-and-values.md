@@ -1,9 +1,10 @@
 ---
 title: "Mission & Values"
+seoTitle: "Our Mission and Values"
 nav: "Mission & Values"
 section: about
 order: 4
-description: "To help Ethiopian adoptees, adoptive families, and biological families find truthful information, reconnect with one another, and build respectful…"
+description: "We help Ethiopian adoptees, adoptive families and biological families find truthful information, reconnect and build respectful relationships."
 ---
 
 ## Our Mission

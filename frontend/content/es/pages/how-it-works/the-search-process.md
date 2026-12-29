@@ -1,9 +1,11 @@
 ---
 title: "El proceso de búsqueda"
+seoTitle: "Cómo es una búsqueda familiar en Etiopía"
 nav: "El proceso de búsqueda"
 section: how-it-works
 order: 2
 kicker: "De los documentos a la investigación sobre el terreno"
+description: "Los diez pasos de una búsqueda familiar en Etiopía: primera consulta gratuita, investigación sobre el terreno, resultados verificados y reencuentro."
 ---
 
 Cada búsqueda de una familia biológica etíope es diferente. Algunos casos pueden empezar con documentos detallados y un lugar de nacimiento claro. Otros pueden empezar solo con un nombre, una fotografía antigua o un poco de información.

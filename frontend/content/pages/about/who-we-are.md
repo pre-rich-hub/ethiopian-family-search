@@ -1,9 +1,10 @@
 ---
 title: "Who We Are"
+seoTitle: "Who We Are"
 nav: "Who We Are"
 section: about
 order: 1
-description: "Ethiopian Family Search is an independent private service based in Addis Ababa, Ethiopia. We help Ethiopian adoptees, adoptive families, and biological…"
+description: "An independent private service in Addis Ababa that searches for the biological families of Ethiopian adoptees. We are not an adoption agency."
 ---
 
 Ethiopian Family Search is an independent private service based in Addis Ababa, Ethiopia. We help Ethiopian adoptees, adoptive families, and biological families find one another, learn about their family history, reconnect, and stay in contact.

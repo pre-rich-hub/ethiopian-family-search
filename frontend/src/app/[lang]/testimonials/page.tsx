@@ -1,16 +1,18 @@
 import type { Metadata } from 'next';
 import PageHero from '@/components/layout/PageHero';
 import CtaBand from '@/components/layout/CtaBand';
+import JsonLd from '@/components/ui/JsonLd';
 import Rich from '@/components/ui/Rich';
 import { fromParams } from '@/lib/dict';
-import { alternates, loc } from '@/lib/i18n';
+import { loc } from '@/lib/i18n';
+import { pageGraph, pageMeta } from '@/lib/seo';
 import { initial } from '@/lib/site';
 
 type Props = { params: Promise<{ lang: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, t } = await fromParams(params);
-  return { title: t.header.testimonials, description: t.testimonialsPage.description, alternates: alternates(lang, '/testimonials/') };
+  return pageMeta({ lang, href: '/testimonials/', ...t.seo.testimonials });
 }
 
 export default async function TestimonialsPage({ params }: Props) {
@@ -18,6 +20,7 @@ export default async function TestimonialsPage({ params }: Props) {
   const p = d.testimonialsPage;
   return (
     <>
+      <JsonLd graph={pageGraph({ lang, t: d, href: '/testimonials/', ...d.seo.testimonials, name: d.header.testimonials, crumbs: [{ href: loc(lang, '/about/'), label: d.sections.about.label }] })} />
       <PageHero
         lang={lang}
         t={d}

@@ -143,7 +143,14 @@
    "eyebrow": "Da dove vengo?",
    "title": "Domande sulle sue *radici etiopi?*",
    "text": "Prima o poi, molte persone adottate cominciano a farsi domande sulle proprie origini e sulla propria famiglia biologica.",
-   "list": ["Chi sono i miei genitori biologici?", "Sono ancora in vita?", "Dove sono nati e dove vivono?", "Ho fratelli o sorelle?", "Com’era la mia vita prima dell’adozione?", "Qual è la storia della mia famiglia biologica?"],
+   "list": [
+    "Chi sono i miei genitori biologici?",
+    "Sono ancora in vita?",
+    "Dove sono nati e dove vivono?",
+    "Ho fratelli o sorelle?",
+    "Com’era la mia vita prima dell’adozione?",
+    "Qual è la storia della mia famiglia biologica?"
+   ],
    "note": "Queste domande sono una parte importante della scoperta della propria identità e della comprensione della storia familiare.",
    "cta": "Inizi la sua ricerca"
   },
@@ -212,7 +219,10 @@
   "wordsNext": "Testimonianze successive",
   "promisesEyebrow": "Su che cosa può contare",
   "promisesTitle": "Il nostro impegno verso le *famiglie*",
-  "promisesText": ["Crediamo che la ricerca familiare debba essere condotta con onestà, sensibilità e rispetto per tutte le persone coinvolte. Il nostro obiettivo non è solo rintracciare i parenti biologici, ma anche rispettare i loro desideri, la loro privacy e le loro decisioni durante tutta la ricerca.", "Ogni possibile legame familiare merita un’attenzione scrupolosa, una gestione responsabile e una verifica adeguata."],
+  "promisesText": [
+   "Crediamo che la ricerca familiare debba essere condotta con onestà, sensibilità e rispetto per tutte le persone coinvolte. Il nostro obiettivo non è solo rintracciare i parenti biologici, ma anche rispettare i loro desideri, la loro privacy e le loro decisioni durante tutta la ricerca.",
+   "Ogni possibile legame familiare merita un’attenzione scrupolosa, una gestione responsabile e una verifica adeguata."
+  ],
   "promisesMore": "Legga i nostri [principi di etica e tutela](ethics)",
   "closing": {
    "title": "La storia della sua famiglia etiope *forse aspetta di essere scoperta*",
@@ -533,7 +543,10 @@
   "faq": "Domande frequenti"
  },
  "photos": {
-  "adoption-documents": { "label": "Esame dei documenti", "alt": "Mani con una penna esaminano vecchie fotografie di famiglia su una pagina di appunti" },
+  "adoption-documents": {
+   "label": "Esame dei documenti",
+   "alt": "Mani con una penna esaminano vecchie fotografie di famiglia su una pagina di appunti"
+  },
   "who-we-are": {
    "label": "Una visita in famiglia",
    "alt": "Una famiglia in visita e i parenti riuniti sulla porta di una casa in Etiopia"
@@ -622,5 +635,49 @@
    "label": "Una famiglia adottiva in Etiopia",
    "alt": "Una famiglia adottiva davanti alla scalinata di un edificio pubblico in Etiopia"
   }
+ },
+ "seo": {
+  "home": {
+   "title": "Trovare la famiglia biologica in Etiopia",
+   "description": "Ricerca indipendente di famiglie biologiche in Etiopia per persone adottate e famiglie adottive. Guidata da Sisay Tilahun dal 2009. Primo esame gratuito."
+  },
+  "about": {
+   "title": "Chi siamo e come lavoriamo",
+   "description": "Chi siamo, come è iniziato questo lavoro nel 2009 con due famiglie spagnole e che cosa guida le ricerche di Sisay Tilahun in Etiopia."
+  },
+  "services": {
+   "title": "Servizi di ricerca familiare in Etiopia",
+   "description": "Ricerca della famiglia biologica, incontri, traduzione, contatti nel tempo e viaggi alle origini in Etiopia, dal primo esame dei documenti in poi."
+  },
+  "how-it-works": {
+   "title": "Come funziona una ricerca",
+   "description": "Come inizia la ricerca di una famiglia biologica in Etiopia, come si svolge sul campo e che cosa aspettarsi. Il primo esame è gratuito."
+  },
+  "for-families": {
+   "title": "Per persone adottate e famiglie",
+   "description": "Indicazioni per persone adottate dall’Etiopia, famiglie adottive e famiglie biologiche che si cercano o cercano risposte."
+  },
+  "our-standards": {
+   "title": "Riservatezza, etica e domande",
+   "description": "Come trattiamo le informazioni personali, le domande difficili e le scelte di tutti durante una ricerca familiare in Etiopia."
+  },
+  "partnerships": {
+   "title": "Collaborazioni e sostegno",
+   "description": "Per organizzazioni, professionisti e sostenitori che vogliono aiutare le persone adottate dall’Etiopia e le loro famiglie a ritrovarsi."
+  },
+  "blog": {
+   "title": "Guide alla ricerca familiare in Etiopia",
+   "description": "Guide pratiche per trovare la famiglia biologica in Etiopia: documenti, nomi, DNA, primo incontro e viaggi alle origini."
+  },
+  "contact": {
+   "title": "Contatti ad Addis Abeba",
+   "description": "Contatti Ethiopian Family Search ad Addis Abeba via WhatsApp, telefono o e-mail. Ci dica che cosa sa: il primo esame è gratuito."
+  },
+  "testimonials": {
+   "title": "Testimonianze di famiglie",
+   "description": "Le parole di persone adottate e famiglie che hanno cercato le proprie radici etiopi e i parenti biologici con Ethiopian Family Search."
+  },
+  "common": "Domande frequenti",
+  "allQuestions": "Vedi tutte le domande"
  }
 }

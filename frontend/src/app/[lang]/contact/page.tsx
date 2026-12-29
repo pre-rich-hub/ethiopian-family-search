@@ -1,18 +1,22 @@
 import type { Metadata } from 'next';
 import PageHero from '@/components/layout/PageHero';
 import ContactForm from '@/components/forms/ContactForm';
+import JsonLd from '@/components/ui/JsonLd';
 import Icon from '@/components/ui/Icon';
 import Rich from '@/components/ui/Rich';
 import { fromParams } from '@/lib/dict';
-import { alternates, loc } from '@/lib/i18n';
+import { loc } from '@/lib/i18n';
+import { pageGraph, pageMeta } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 type Props = { params: Promise<{ lang: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, t } = await fromParams(params);
-  return { title: t.common.contact, description: t.contactPage.description, alternates: alternates(lang, '/contact/') };
+  return pageMeta({ lang, href: '/contact/', ...t.seo.contact, photo: { src: PHOTO } });
 }
+
+const PHOTO = '/photos/adoptee-heritage-trips-6.jpg';
 
 export default async function ContactPage({ params }: Props) {
   const { lang, t } = await fromParams(params);
@@ -26,6 +30,7 @@ export default async function ContactPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd graph={pageGraph({ lang, t, href: '/contact/', ...t.seo.contact, photo: { src: PHOTO }, type: 'ContactPage', name: t.common.contact })} />
       <PageHero
         lang={lang}
         t={t}
@@ -33,7 +38,7 @@ export default async function ContactPage({ params }: Props) {
         eyebrow={c.eyebrow}
         kicker={c.kicker}
         lede={c.lede}
-        photo={{ label: c.photo, src: '/photos/adoptee-heritage-trips-6.jpg', alt: '' }}
+        photo={{ label: c.photo, src: PHOTO, alt: '' }}
       />
       <section className="section">
         <div className="wrap contact">

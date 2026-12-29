@@ -1,10 +1,11 @@
 ---
 title: "Adoptee Heritage & Roots Support"
+seoTitle: "Ethiopian Adoptee Heritage Trips"
 nav: "Adoptee Heritage Trips"
 section: services
 order: 5
 kicker: "Understanding Your Ethiopian Roots"
-description: "For many adoptees, finding biological family is only one part of understanding their story."
+description: "Visit your birthplace in Ethiopia with local guidance, family meetings, translation and cultural support for adoptees and their families."
 ---
 
 For many adoptees, finding biological family is only one part of understanding their story.

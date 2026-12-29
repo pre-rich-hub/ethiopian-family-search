@@ -1,8 +1,10 @@
 ---
 title: "Preguntas frecuentes"
+seoTitle: "Búsqueda familiar en Etiopía: preguntas"
 nav: "FAQ"
 section: our-standards
 order: 3
+description: "Respuestas claras sobre coste, plazos, documentos, privacidad, contacto y reencuentros al buscar a una familia biológica en Etiopía."
 ---
 
 ## Preguntas generales

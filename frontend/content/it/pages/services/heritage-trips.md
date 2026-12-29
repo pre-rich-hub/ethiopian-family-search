@@ -1,9 +1,11 @@
 ---
 title: "Origini e radici per le persone adottate"
+seoTitle: "Viaggio alle origini in Etiopia"
 nav: "Viaggi alle origini"
 section: services
 order: 5
 kicker: "Capire le sue radici etiopi"
+description: "Visiti il suo luogo di nascita in Etiopia con una guida locale, incontri familiari, traduzione e sostegno culturale per le persone adottate."
 ---
 
 Per molte persone adottate, trovare la famiglia biologica è solo una parte del capire la propria storia.

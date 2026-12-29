@@ -1,10 +1,11 @@
 ---
 title: "Birth Family Search"
+seoTitle: "Birth Family Search in Ethiopia"
 nav: "Birth Family Search"
 section: services
 order: 1
 kicker: "Finding Ethiopian Biological Family"
-description: "This service is for Ethiopian adoptees, adoptive families, and families looking for Ethiopian relatives who were separated through adoption."
+description: "We search for biological parents, siblings and relatives in Ethiopia, using adoption records and field visits to towns, villages and kebeles."
 ---
 
 This service is for Ethiopian adoptees, adoptive families, and families looking for Ethiopian relatives who were separated through adoption.

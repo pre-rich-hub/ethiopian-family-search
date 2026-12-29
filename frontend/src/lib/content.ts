@@ -4,12 +4,14 @@ import matter from 'gray-matter';
 import { Marked } from 'marked';
 import { getDict } from './dict';
 import { languages, loc, type Lang } from './i18n';
-import { sectionKeys } from './site';
+import { sectionKeys, type SectionKey } from './site';
 
 const ROOT = path.join(process.cwd(), 'content');
 
 export type PageMeta = {
   title: string;
+  /** Title for search results and browser tabs, when the page title alone says too little. */
+  seoTitle?: string;
   nav: string;
   section: string;
   order: number;
@@ -62,6 +64,10 @@ function summary(md: string) {
 export const headingsOf = (md: string) =>
   [...md.matchAll(/^## (.+)$/gm)].map((m) => ({ id: slugify(m[1]), text: m[1].replace(/\*\*/g, '') }));
 
+/** Questions and answers of the FAQ page, in page order. */
+export const getFaq = (lang: Lang) =>
+  [...(getPage(lang, 'our-standards', 'faq')?.body ?? '').matchAll(/<summary>(.+?)<\/summary>([\s\S]*?)<\/details>/g)].map((m) => ({ q: m[1].trim(), html: renderMarkdown(m[2].trim(), lang).trim() }));
+
 const cache = new Map<Lang, Page[]>();
 /** English pages are in content/pages, translations in content/<language>/pages (same file names). */
 export function getPages(lang: Lang): Page[] {
@@ -86,7 +92,7 @@ export const getPage = (lang: Lang, section: string, slug: string) =>
   getPages(lang).find((p) => p.section === section && p.slug === slug);
 
 export type NavLink = { href: string; label: string; blurb: string };
-export type NavGroup = { key: string; label: string; intro: string; href: string; links: NavLink[] };
+export type NavGroup = { key: SectionKey; label: string; intro: string; href: string; links: NavLink[] };
 
 export function getNav(lang: Lang): NavGroup[] {
   const pages = getPages(lang);

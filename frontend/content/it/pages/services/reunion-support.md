@@ -1,9 +1,11 @@
 ---
 title: "Sostegno all’incontro"
+seoTitle: "Incontrare la famiglia di nascita in Etiopia"
 nav: "Sostegno all’incontro"
 section: services
 order: 3
 kicker: "Riunire le famiglie in Etiopia"
+description: "Un aiuto per il primo incontro in Etiopia: preparazione, trasporti, viaggi rurali, traduzione, guida culturale e sostegno il giorno stesso."
 ---
 
 Dopo aver trovato una famiglia biologica, incontrarsi di persona può essere uno dei momenti più significativi nel percorso di una persona adottata.

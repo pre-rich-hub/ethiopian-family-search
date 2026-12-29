@@ -1,9 +1,11 @@
 ---
 title: "Suche nach der Herkunftsfamilie"
+seoTitle: "Leibliche Familie in Äthiopien suchen"
 nav: "Suche nach der Herkunftsfamilie"
 section: services
 order: 1
 kicker: "Die leibliche Familie in Äthiopien finden"
+description: "Wir suchen leibliche Eltern, Geschwister und Verwandte in Äthiopien, anhand von Adoptionsunterlagen und Besuchen in Städten, Dörfern und Kebeles."
 ---
 
 Diese Leistung richtet sich an äthiopische Adoptierte, Adoptivfamilien und Familien, die äthiopische Verwandte suchen, von denen sie durch Adoption getrennt wurden.

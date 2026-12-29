@@ -299,5 +299,49 @@
   "international-partnerships": { "label": "A heritage group", "alt": "A heritage trip group outside a palace building in a garden" },
   "support-our-work": { "label": "Visiting a family at home", "alt": "A family and village elders gathered outside a mud house" },
   "work-with-us": { "label": "An adoptive family in Ethiopia", "alt": "An adoptive family in front of the steps of a public building in Ethiopia" }
- }
+ },
+  "seo": {
+    "home": {
+      "title": "Find Your Birth Family in Ethiopia",
+      "description": "Independent birth family search in Ethiopia for adoptees and adoptive families. Field searches led by Sisay Tilahun in Addis Ababa since 2009. Free first review."
+    },
+    "about": {
+      "title": "About Ethiopian Family Search",
+      "description": "Who we are, how this work began in 2009 with two Spanish families, and what guides Sisay Tilahun’s birth family searches in Ethiopia."
+    },
+    "services": {
+      "title": "Ethiopian Birth Family Search Services",
+      "description": "Birth family search, reunions, translation, ongoing contact and heritage trips in Ethiopia, from the first document review to years after a reunion."
+    },
+    "how-it-works": {
+      "title": "How a Birth Family Search Works",
+      "description": "How a birth family search in Ethiopia begins, how it is carried out in the field, and what you can expect along the way. The first review is free."
+    },
+    "for-families": {
+      "title": "For Adoptees and Their Families",
+      "description": "Guidance for Ethiopian adoptees, adoptive families and biological families in Ethiopia who are looking for one another or for answers."
+    },
+    "our-standards": {
+      "title": "Privacy, Ethics and Questions",
+      "description": "How we handle personal information, difficult questions and the choices of everyone involved in an Ethiopian birth family search."
+    },
+    "partnerships": {
+      "title": "Partnerships and Support",
+      "description": "For organizations, professionals and supporters who want to help Ethiopian adoptees and families find and stay in touch with one another."
+    },
+    "blog": {
+      "title": "Ethiopian Family Search Guides",
+      "description": "Practical guides to finding biological family in Ethiopia: documents, names, DNA, first meetings and heritage trips, written from field experience."
+    },
+    "contact": {
+      "title": "Contact Us in Addis Ababa",
+      "description": "Contact Ethiopian Family Search in Addis Ababa by WhatsApp, phone or email. Tell us what you know and get a free first review of your search."
+    },
+    "testimonials": {
+      "title": "Testimonials From Adoptees and Families",
+      "description": "Words from adoptees and families who searched for their Ethiopian roots and biological relatives with Ethiopian Family Search."
+    },
+    "common": "Common questions",
+    "allQuestions": "See all questions"
+  }
 }

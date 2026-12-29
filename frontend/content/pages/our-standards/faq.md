@@ -1,9 +1,10 @@
 ---
 title: "Frequently Asked Questions"
+seoTitle: "Ethiopian Birth Family Search FAQ"
 nav: "FAQ"
 section: our-standards
 order: 3
-description: "Ethiopian Family Search is an independent private service based in Addis Ababa, Ethiopia. We help Ethiopian adoptees, adoptive families, and biological…"
+description: "Clear answers on cost, time, documents, privacy, contact and reunions when you are looking for a biological family in Ethiopia."
 ---
 
 ## General Questions

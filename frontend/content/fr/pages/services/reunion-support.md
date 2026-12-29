@@ -1,9 +1,11 @@
 ---
 title: "Accompagnement des retrouvailles"
+seoTitle: "Retrouvailles familiales en Éthiopie"
 nav: "Accompagnement des retrouvailles"
 section: services
 order: 3
 kicker: "Réunir les familles en Éthiopie"
+description: "Une aide pour la première rencontre en Éthiopie : préparation, transport, trajets ruraux, traduction, repères culturels et présence le jour même."
 ---
 
 Une fois la famille biologique retrouvée, se rencontrer en personne peut être l’un des moments les plus forts du parcours d’une personne adoptée.

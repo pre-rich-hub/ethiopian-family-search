@@ -1,8 +1,10 @@
 ---
 title: "Für Adoptierte"
+seoTitle: "Aus Äthiopien adoptiert: Familie finden"
 nav: "Für Adoptierte"
 section: for-families
 order: 1
+description: "Aus Äthiopien adoptiert? So suchen Sie Ihre Herkunftsfamilie, diese Informationen helfen, und so entsteht Kontakt in Ihrem eigenen Tempo."
 ---
 
 Wenn Sie in Äthiopien geboren und in ein anderes Land adoptiert wurden, haben Sie vielleicht Fragen dazu, woher Sie kommen, wer Ihre leibliche Familie ist und was vor und nach Ihrer Adoption geschah.

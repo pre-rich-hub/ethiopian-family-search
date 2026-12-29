@@ -1,10 +1,11 @@
 ---
 title: "Reconnection and Communication"
+seoTitle: "Reconnecting With Ethiopian Birth Family"
 nav: "Reconnection & Communication"
 section: services
 order: 2
 kicker: "Supporting Families Before, During, and After Reunion"
-description: "Finding a biological family is an important step in the search journey. Reconnecting with relatives, meeting in person, and maintaining communication…"
+description: "After a family is found, we help with messages, letters, photographs, video calls and translation so both sides can stay in touch."
 ---
 
 Finding a biological family is an important step in the search journey. Reconnecting with relatives, meeting in person, and maintaining communication afterward can be equally meaningful.

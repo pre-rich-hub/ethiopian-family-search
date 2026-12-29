@@ -1,8 +1,10 @@
 ---
 title: "Privatsphäre und Vertraulichkeit"
+seoTitle: "Privatsphäre und Vertraulichkeit"
 nav: "Privatsphäre und Vertraulichkeit"
 section: our-standards
 order: 1
+description: "Wie wir mit Adoptionsunterlagen, Fotos, Familiengeschichten und Kontaktdaten umgehen und wann Informationen bei einer Suche weitergegeben werden."
 ---
 
 Bei Familiensuchen geht es um persönliche Informationen, Adoptionsunterlagen, Familiengeschichten, Fotos, Kontaktdaten und manchmal um sehr persönliche Einzelheiten aus dem Leben von Menschen.

@@ -1,8 +1,10 @@
 ---
 title: "Para familias adoptivas"
+seoTitle: "Familias que adoptaron en Etiopía"
 nav: "Para familias adoptivas"
 section: for-families
 order: 2
+description: "Cómo los padres adoptivos pueden ayudar a un hijo adoptado en Etiopía a conocer sus orígenes, empezando por los documentos de adopción que ya tienen."
 ---
 
 La adopción puede unir a un niño con una nueva familia y dejar sin respuesta preguntas importantes sobre su vida anterior.

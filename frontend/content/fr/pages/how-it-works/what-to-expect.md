@@ -1,9 +1,11 @@
 ---
 title: "À quoi s’attendre"
+seoTitle: "À quoi s’attendre d’une recherche"
 nav: "À quoi s’attendre"
 section: how-it-works
 order: 3
 kicker: "Une recherche personnelle et attentive"
+description: "Combien de temps peut durer une recherche familiale en Éthiopie, ce qui peut être trouvé et ce que personne ne peut garantir. Des attentes honnêtes."
 ---
 
 Rechercher une famille biologique éthiopienne peut être un processus long et profondément personnel.

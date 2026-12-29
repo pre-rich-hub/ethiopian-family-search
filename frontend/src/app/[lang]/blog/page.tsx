@@ -2,11 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/layout/PageHero';
 import CtaBand from '@/components/layout/CtaBand';
+import JsonLd from '@/components/ui/JsonLd';
 import Icon from '@/components/ui/Icon';
 import Photo from '@/components/ui/Photo';
 import Rich from '@/components/ui/Rich';
 import { fromParams } from '@/lib/dict';
-import { alternates, loc } from '@/lib/i18n';
+import { loc } from '@/lib/i18n';
+import { itemList, pageGraph, pageMeta } from '@/lib/seo';
 import { formatDate, getPosts } from '@/lib/content';
 import { heroPhoto } from '@/lib/photos';
 
@@ -14,7 +16,7 @@ type Props = { params: Promise<{ lang: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, t } = await fromParams(params);
-  return { title: t.header.blog, description: t.blog.description, alternates: alternates(lang, '/blog/') };
+  return pageMeta({ lang, href: '/blog/', ...t.seo.blog });
 }
 
 // Names are in messages/<language>.json, in the same order.
@@ -26,6 +28,12 @@ export default async function BlogPage({ params }: Props) {
   const posts = getPosts(lang);
   return (
     <>
+      <JsonLd
+        graph={pageGraph({
+          lang, t, href: '/blog/', ...t.seo.blog, type: 'CollectionPage', name: t.header.blog,
+          extra: { mainEntity: itemList(posts.map((p) => ({ href: loc(lang, `/blog/${p.slug}/`), label: p.title }))) },
+        })}
+      />
       <PageHero
         lang={lang}
         t={t}

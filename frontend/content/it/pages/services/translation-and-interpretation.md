@@ -1,9 +1,11 @@
 ---
 title: "Traduzione e interpretariato"
+seoTitle: "Traduzione dall’amarico per le famiglie"
 nav: "Traduzione e interpretariato"
 section: services
 order: 4
 kicker: "Unire le famiglie al di là delle lingue"
+description: "Traduzione tra inglese, amarico e altre lingue etiopi per lettere, messaggi, telefonate, videochiamate e incontri familiari."
 ---
 
 Trovare una famiglia biologica è spesso solo l’inizio di un legame che dura tutta la vita. Tuttavia, le differenze di lingua e la distanza possono rendere difficile la comunicazione tra le persone adottate e i parenti biologici etiopi.

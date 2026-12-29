@@ -1,8 +1,10 @@
 ---
 title: "Para familias biológicas"
+seoTitle: "Buscar a un familiar adoptado en el extranjero"
 nav: "Para familias biológicas"
 section: for-families
 order: 3
+description: "Para padres y familiares etíopes que buscan a un hijo adoptado en el extranjero: cuándo podemos ayudar y cuándo, sinceramente, no podemos."
 ---
 
 Si es una madre, un padre, un hermano, una hermana, un abuelo, una abuela o un familiar biológico etíope que busca a un miembro de su familia del que le separó la adopción, quizá tenga muchas preguntas.

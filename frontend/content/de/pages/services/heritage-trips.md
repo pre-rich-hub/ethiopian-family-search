@@ -1,9 +1,11 @@
 ---
 title: "Herkunft und Wurzeln für Adoptierte"
+seoTitle: "Herkunftsreisen nach Äthiopien"
 nav: "Reisen zu den Wurzeln"
 section: services
 order: 5
 kicker: "Ihre äthiopischen Wurzeln verstehen"
+description: "Besuchen Sie Ihren Geburtsort in Äthiopien mit örtlicher Begleitung, Familientreffen, Übersetzung und kultureller Unterstützung für Adoptierte."
 ---
 
 Für viele Adoptierte ist das Finden der leiblichen Familie nur ein Teil davon, die eigene Geschichte zu verstehen.

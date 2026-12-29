@@ -1,10 +1,11 @@
 ---
 title: "Translation & Interpretation"
+seoTitle: "Amharic Translation for Families"
 nav: "Translation & Interpretation"
 section: services
 order: 4
 kicker: "Connecting Families Across Languages"
-description: "Finding a biological family is often only the beginning of a lifelong connection. However, differences in language and distance can make communication…"
+description: "Translation between English, Amharic and other Ethiopian languages for letters, messages, phone and video calls, and family meetings."
 ---
 
 Finding a biological family is often only the beginning of a lifelong connection. However, differences in language and distance can make communication difficult for adoptees and their Ethiopian biological relatives.

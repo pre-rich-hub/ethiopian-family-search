@@ -1,8 +1,10 @@
 ---
 title: "Pour les personnes adoptées"
+seoTitle: "Adopté d’Éthiopie : retrouver sa famille"
 nav: "Pour les personnes adoptées"
 section: for-families
 order: 1
+description: "Vous avez été adopté en Éthiopie ? Découvrez comment rechercher votre famille de naissance, quelles informations aident et comment avancer à votre rythme."
 ---
 
 Si vous êtes né(e) en Éthiopie et avez été adopté(e) dans un autre pays, vous vous demandez peut-être d’où vous venez, qui est votre famille biologique et ce qui s’est passé avant et après votre adoption.

@@ -35,7 +35,7 @@ export default function LangSwitch({ lang, label }: { lang: Lang; label: string 
       onPointerLeave={(e) => { if (byMouse(e)) e.currentTarget.open = false; }}
     >
       {/* With a mouse the menu is already open from hovering, so a click must not close it again. */}
-      <summary onClick={(e) => { if (byMouse(e)) e.preventDefault(); }} aria-label={`${label}: ${current.name}`}>
+      <summary onClick={(e) => { if (byMouse(e)) e.preventDefault(); }} aria-label={`${label}: ${lang.toUpperCase()}, ${current.name}`}>
         <Icon name="globe" /> <span>{lang.toUpperCase()}</span>
       </summary>
       <ul>

@@ -1,8 +1,10 @@
 ---
 title: "Ética y protección"
+seoTitle: "Ética y protección"
 nav: "Ética y protección"
 section: our-standards
 order: 2
+description: "Los principios de nuestras búsquedas familiares en Etiopía: respeto a cada persona, informes sinceros, sin falsas promesas y sin presión para el contacto."
 ---
 
 La búsqueda familiar y el reencuentro implican a personas, familias y comunidades reales, y a veces muchos años de separación.

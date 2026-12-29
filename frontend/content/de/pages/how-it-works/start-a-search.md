@@ -1,9 +1,11 @@
 ---
 title: "Suche beginnen"
+seoTitle: "Familiensuche in Äthiopien beginnen"
 nav: "Suche beginnen"
 section: how-it-works
 order: 1
 kicker: "Beginnen Sie mit einer kostenlosen Erstberatung"
+description: "Sagen Sie uns, was Sie wissen: ein Name, ein Datum, ein Foto oder ein Dorf. Erstberatung und Prüfung der Unterlagen sind kostenlos und unverbindlich."
 ---
 
 Wenn Sie Ihre äthiopische leibliche Familie suchen, ist der erste Schritt einfach, uns zu kontaktieren.

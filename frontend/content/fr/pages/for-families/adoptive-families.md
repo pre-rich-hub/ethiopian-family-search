@@ -1,8 +1,10 @@
 ---
 title: "Pour les familles adoptives"
+seoTitle: "Familles ayant adopté en Éthiopie"
 nav: "Pour les familles adoptives"
 section: for-families
 order: 2
+description: "Comment les parents adoptifs peuvent aider un enfant adopté en Éthiopie à connaître ses origines, en commençant par les documents d’adoption qu’ils ont déjà."
 ---
 
 L’adoption peut relier un enfant à une nouvelle famille tout en laissant sans réponse des questions importantes sur sa vie d’avant.

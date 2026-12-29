@@ -1,9 +1,11 @@
 ---
 title: "Il nostro percorso di 17 anni"
+seoTitle: "Il nostro percorso di 17 anni"
 nav: "Il nostro percorso di 17 anni"
 section: about
 order: 3
 kicker: "Diciassette anni di ricerca familiare, ricongiungimenti e scoperte"
+description: "Come la richiesta di due famiglie spagnole, il 15 febbraio 2009, è diventata più di diciassette anni di ricerche familiari in tutta l’Etiopia."
 ---
 
 Il 15 febbraio 2009 una piccola richiesta di due famiglie spagnole è diventata l’inizio di un percorso che continua da più di diciassette anni.

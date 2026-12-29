@@ -1,8 +1,10 @@
 ---
 title: "Internationale Partnerschaften"
+seoTitle: "Internationale Partnerschaften"
 nav: "Internationale Partnerschaften"
 section: partnerships
 order: 1
+description: "Wie Organisationen und Fachleute außerhalb Äthiopiens mit uns Adoptierte, Adoptivfamilien und leibliche Familien unterstützen können."
 ---
 
 Ethiopian Family Search arbeitet mit Organisationen und Fachleuten außerhalb Äthiopiens, die äthiopische Adoptierte, Adoptivfamilien und leibliche Familien unterstützen.

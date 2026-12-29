@@ -1,8 +1,10 @@
 ---
 title: "Domande frequenti"
+seoTitle: "Ricerca familiare in Etiopia: domande"
 nav: "FAQ"
 section: our-standards
 order: 3
+description: "Risposte chiare su costi, tempi, documenti, riservatezza, contatti e incontri quando si cerca una famiglia biologica in Etiopia."
 ---
 
 ## Domande generali

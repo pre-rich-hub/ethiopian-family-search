@@ -37,6 +37,10 @@ RedirectMatch 301 ^/en/(.+)$ /$1
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Content-Security-Policy "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+  # Next.js keeps page data in .txt files; they should not show up as search results.
+  <FilesMatch "^(index|__next.*)\\.txt$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
   <FilesMatch "\\.(html|txt)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>

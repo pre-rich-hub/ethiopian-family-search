@@ -1,9 +1,11 @@
 ---
 title: "Übersetzen und Dolmetschen"
+seoTitle: "Amharisch-Übersetzung für Familien"
 nav: "Übersetzen und Dolmetschen"
 section: services
 order: 4
 kicker: "Familien über Sprachen hinweg verbinden"
+description: "Übersetzung zwischen Englisch, Amharisch und weiteren äthiopischen Sprachen für Briefe, Nachrichten, Anrufe und Familientreffen."
 ---
 
 Eine leibliche Familie zu finden, ist oft nur der Anfang einer lebenslangen Verbindung. Sprachunterschiede und Entfernung können die Kommunikation zwischen Adoptierten und ihren äthiopischen leiblichen Verwandten jedoch erschweren.

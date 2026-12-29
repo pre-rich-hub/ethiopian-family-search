@@ -1,9 +1,11 @@
 ---
 title: "Notre parcours de 17 ans"
+seoTitle: "Notre parcours de 17 ans"
 nav: "Notre parcours de 17 ans"
 section: about
 order: 3
 kicker: "Dix-sept ans de recherche familiale, de retrouvailles et de découvertes"
+description: "Comment la demande de deux familles espagnoles, le 15 février 2009, est devenue plus de dix-sept ans de recherches familiales à travers l’Éthiopie."
 ---
 
 Le 15 février 2009, une petite demande de deux familles espagnoles a marqué le début d’un parcours qui se poursuit depuis plus de dix-sept ans.

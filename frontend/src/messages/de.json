@@ -143,7 +143,14 @@
    "eyebrow": "Woher komme ich?",
    "title": "Fragen zu Ihren *äthiopischen Wurzeln?*",
    "text": "Früher oder später beginnen viele Adoptierte, Fragen zu ihrer Herkunft und ihrer leiblichen Familie zu stellen.",
-   "list": ["Wer sind meine leiblichen Eltern?", "Leben sie noch?", "Wo wurden sie geboren und wo leben sie?", "Habe ich Brüder oder Schwestern?", "Wie war mein Leben vor der Adoption?", "Was ist die Geschichte meiner leiblichen Familie?"],
+   "list": [
+    "Wer sind meine leiblichen Eltern?",
+    "Leben sie noch?",
+    "Wo wurden sie geboren und wo leben sie?",
+    "Habe ich Brüder oder Schwestern?",
+    "Wie war mein Leben vor der Adoption?",
+    "Was ist die Geschichte meiner leiblichen Familie?"
+   ],
    "note": "Diese Fragen sind ein wichtiger Teil davon, die eigene Identität zu entdecken und die Familiengeschichte zu verstehen.",
    "cta": "Ihre Suche beginnen"
   },
@@ -212,7 +219,10 @@
   "wordsNext": "Nächste Erfahrungsberichte",
   "promisesEyebrow": "Worauf Sie sich verlassen können",
   "promisesTitle": "Unsere Verpflichtung gegenüber *Familien*",
-  "promisesText": ["Wir sind überzeugt, dass eine Familiensuche mit Ehrlichkeit, Feingefühl und Respekt für alle Beteiligten durchgeführt werden sollte. Unser Ziel ist es nicht nur, leibliche Verwandte zu finden, sondern auch ihre Wünsche, ihre Privatsphäre und ihre Entscheidungen während der gesamten Suche zu achten.", "Jede mögliche familiäre Verbindung verdient sorgfältige Aufmerksamkeit, einen verantwortungsvollen Umgang und eine angemessene Überprüfung."],
+  "promisesText": [
+   "Wir sind überzeugt, dass eine Familiensuche mit Ehrlichkeit, Feingefühl und Respekt für alle Beteiligten durchgeführt werden sollte. Unser Ziel ist es nicht nur, leibliche Verwandte zu finden, sondern auch ihre Wünsche, ihre Privatsphäre und ihre Entscheidungen während der gesamten Suche zu achten.",
+   "Jede mögliche familiäre Verbindung verdient sorgfältige Aufmerksamkeit, einen verantwortungsvollen Umgang und eine angemessene Überprüfung."
+  ],
   "promisesMore": "Lesen Sie unsere [Grundsätze zu Ethik und Schutz](ethics)",
   "closing": {
    "title": "Ihre äthiopische Familiengeschichte wartet vielleicht darauf, *entdeckt zu werden*",
@@ -533,7 +543,10 @@
   "faq": "Häufig gestellte Fragen"
  },
  "photos": {
-  "adoption-documents": { "label": "Prüfung von Unterlagen", "alt": "Hände mit einem Stift gehen alte Familienfotos auf einem Notizblatt durch" },
+  "adoption-documents": {
+   "label": "Prüfung von Unterlagen",
+   "alt": "Hände mit einem Stift gehen alte Familienfotos auf einem Notizblatt durch"
+  },
   "who-we-are": {
    "label": "Ein Familienbesuch",
    "alt": "Eine Familie auf Besuch und Verwandte in der Tür eines Hauses in Äthiopien"
@@ -622,5 +635,49 @@
    "label": "Eine Adoptivfamilie in Äthiopien",
    "alt": "Eine Adoptivfamilie vor der Treppe eines öffentlichen Gebäudes in Äthiopien"
   }
+ },
+ "seo": {
+  "home": {
+   "title": "Leibliche Familie in Äthiopien finden",
+   "description": "Unabhängige Suche nach leiblichen Familien in Äthiopien für Adoptierte und Adoptivfamilien. Seit 2009 geleitet von Sisay Tilahun. Erste Prüfung kostenlos."
+  },
+  "about": {
+   "title": "Über uns",
+   "description": "Wer wir sind, wie diese Arbeit 2009 mit zwei spanischen Familien begann und was Sisay Tilahuns Familiensuche in Äthiopien leitet."
+  },
+  "services": {
+   "title": "Leistungen der Familiensuche in Äthiopien",
+   "description": "Familiensuche, Wiedersehen, Übersetzung, dauerhafter Kontakt und Herkunftsreisen in Äthiopien, von der ersten Prüfung der Unterlagen an."
+  },
+  "how-it-works": {
+   "title": "So funktioniert die Familiensuche",
+   "description": "Wie die Suche nach einer leiblichen Familie in Äthiopien beginnt, wie sie vor Ort abläuft und was Sie erwarten können. Die erste Prüfung ist kostenlos."
+  },
+  "for-families": {
+   "title": "Für Adoptierte und Familien",
+   "description": "Orientierung für Adoptierte aus Äthiopien, Adoptivfamilien und leibliche Familien, die einander oder Antworten suchen."
+  },
+  "our-standards": {
+   "title": "Datenschutz, Ethik und Fragen",
+   "description": "Wie wir bei einer Familiensuche in Äthiopien mit persönlichen Informationen, schwierigen Fragen und den Entscheidungen aller Beteiligten umgehen."
+  },
+  "partnerships": {
+   "title": "Partnerschaften und Unterstützung",
+   "description": "Für Organisationen, Fachleute und Unterstützer, die Adoptierten aus Äthiopien und ihren Familien helfen möchten, einander zu finden."
+  },
+  "blog": {
+   "title": "Ratgeber zur Familiensuche",
+   "description": "Praktische Ratgeber zur Suche nach der leiblichen Familie in Äthiopien: Unterlagen, Namen, DNA, erstes Treffen und Herkunftsreisen."
+  },
+  "contact": {
+   "title": "Kontakt in Addis Abeba",
+   "description": "Kontaktieren Sie Ethiopian Family Search in Addis Abeba per WhatsApp, Telefon oder E-Mail. Sagen Sie uns, was Sie wissen. Die erste Prüfung ist kostenlos."
+  },
+  "testimonials": {
+   "title": "Erfahrungen von Familien",
+   "description": "Worte von Adoptierten und Familien, die mit Ethiopian Family Search nach ihren äthiopischen Wurzeln und leiblichen Verwandten gesucht haben."
+  },
+  "common": "Häufige Fragen",
+  "allQuestions": "Alle Fragen ansehen"
  }
 }

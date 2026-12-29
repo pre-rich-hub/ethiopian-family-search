@@ -1,8 +1,10 @@
 ---
 title: "Ethik und Schutz"
+seoTitle: "Ethik und Schutz"
 nav: "Ethik und Schutz"
 section: our-standards
 order: 2
+description: "Die Grundsätze unserer Familiensuche in Äthiopien: Respekt vor jedem Menschen, ehrliche Berichte, keine falschen Versprechen und kein Druck zum Kontakt."
 ---
 
 Bei Familiensuche und Wiederverbindung geht es um echte Menschen, Familien, Gemeinschaften und manchmal um viele Jahre der Trennung.

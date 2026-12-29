@@ -1,8 +1,10 @@
 ---
 title: "Questions fréquentes"
+seoTitle: "Recherche familiale en Éthiopie : FAQ"
 nav: "FAQ"
 section: our-standards
 order: 3
+description: "Des réponses claires sur le coût, la durée, les documents, la confidentialité et les retrouvailles lorsque vous recherchez une famille biologique en Éthiopie."
 ---
 
 ## Questions générales

@@ -1,10 +1,11 @@
 ---
 title: "Our 17-Year Journey"
+seoTitle: "Our 17-Year Journey"
 nav: "Our 17-Year Journey"
 section: about
 order: 3
 kicker: "Seventeen Years of Family Tracing, Reconnection and Discovery"
-description: "On February 15, 2009, a small request from two Spanish families became the beginning of a journey that has continued for more than seventeen years."
+description: "How a request from two Spanish families on February 15, 2009 became more than seventeen years of family tracing across Ethiopia."
 ---
 
 On February 15, 2009, a small request from two Spanish families became the beginning of a journey that has continued for more than seventeen years.

@@ -1,9 +1,11 @@
 ---
 title: "Der Ablauf der Suche"
+seoTitle: "So läuft eine Familiensuche in Äthiopien ab"
 nav: "Der Ablauf der Suche"
 section: how-it-works
 order: 2
 kicker: "Von den Dokumenten zur Nachforschung vor Ort"
+description: "Die zehn Schritte einer Familiensuche in Äthiopien: kostenlose Erstberatung, Suche vor Ort, geprüfte Ergebnisse und Begleitung beim Wiedersehen."
 ---
 
 Jede Suche nach einer äthiopischen leiblichen Familie ist anders. Manche Fälle beginnen mit ausführlichen Unterlagen und einem klaren Geburtsort. Andere beginnen vielleicht nur mit einem Namen, einem alten Foto oder wenigen Informationen.

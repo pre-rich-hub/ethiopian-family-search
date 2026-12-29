@@ -1,8 +1,10 @@
 ---
 title: "Etica e tutela"
+seoTitle: "Etica e tutela"
 nav: "Etica e tutela"
 section: our-standards
 order: 2
+description: "I principi delle nostre ricerche familiari in Etiopia: rispetto per ogni persona, resoconti onesti, nessuna falsa promessa e nessuna pressione al contatto."
 ---
 
 La ricerca familiare e il ricongiungimento coinvolgono persone, famiglie e comunità reali e a volte molti anni di separazione.

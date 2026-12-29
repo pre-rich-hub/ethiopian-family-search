@@ -1,9 +1,11 @@
 ---
 title: "Orígenes y raíces para personas adoptadas"
+seoTitle: "Viaje a los orígenes en Etiopía"
 nav: "Viajes a los orígenes"
 section: services
 order: 5
 kicker: "Entender sus raíces etíopes"
+description: "Visite su lugar de nacimiento en Etiopía con orientación local, encuentros familiares, traducción y apoyo cultural para personas adoptadas."
 ---
 
 Para muchas personas adoptadas, encontrar a la familia biológica es solo una parte de entender su historia.

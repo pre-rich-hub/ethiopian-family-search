@@ -1,8 +1,10 @@
 ---
 title: "Mit uns arbeiten"
+seoTitle: "Mit uns arbeiten"
 nav: "Mit uns arbeiten"
 section: partnerships
 order: 3
+description: "Wir freuen uns über verantwortungsvolle Zusammenarbeit mit Organisationen und Fachleuten, die Adoptierte aus Äthiopien und ihre Familien unterstützen."
 ---
 
 Ethiopian Family Search begrüßt eine verantwortungsvolle Zusammenarbeit mit Organisationen und Fachleuten, die äthiopische Adoptierte, Adoptivfamilien und leibliche Familien unterstützen.

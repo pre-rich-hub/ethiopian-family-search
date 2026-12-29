@@ -1,8 +1,10 @@
 ---
 title: "Per le famiglie biologiche"
+seoTitle: "Trovare un parente adottato all’estero"
 nav: "Per le famiglie biologiche"
 section: for-families
 order: 3
+description: "Per genitori e parenti etiopi che cercano un figlio adottato all’estero: quando possiamo aiutare e quando, onestamente, non possiamo."
 ---
 
 Se è una madre, un padre, un fratello, una sorella, un nonno, una nonna o un parente biologico etiope e cerca un familiare da cui l’adozione l’ha separata, può avere molte domande.

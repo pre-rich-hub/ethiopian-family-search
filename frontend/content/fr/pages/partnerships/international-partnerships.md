@@ -1,8 +1,10 @@
 ---
 title: "Partenariats internationaux"
+seoTitle: "Partenariats internationaux"
 nav: "Partenariats internationaux"
 section: partnerships
 order: 1
+description: "Comment les organisations et professionnels hors d’Éthiopie peuvent travailler avec nous pour aider personnes adoptées et familles."
 ---
 
 Ethiopian Family Search travaille avec des organisations et des professionnels hors d’Éthiopie qui accompagnent des personnes adoptées d’Éthiopie, des familles adoptives et des familles biologiques.

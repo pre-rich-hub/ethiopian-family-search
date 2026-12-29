@@ -1,8 +1,10 @@
 ---
 title: "Per le persone adottate"
+seoTitle: "Adottati dall’Etiopia: trovare la famiglia"
 nav: "Per le persone adottate"
 section: for-families
 order: 1
+description: "È stato adottato dall’Etiopia? Scopra come cercare la sua famiglia di nascita, quali informazioni aiutano e come avere contatti con i suoi tempi."
 ---
 
 Se è nato o nata in Etiopia e l’adozione l’ha portata in un altro Paese, può avere domande su da dove viene, su chi è la sua famiglia biologica e su che cosa è successo prima e dopo l’adozione.

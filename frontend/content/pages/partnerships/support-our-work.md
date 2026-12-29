@@ -1,9 +1,10 @@
 ---
 title: "Support Our Work"
+seoTitle: "Support Our Work"
 nav: "Support Our Work"
 section: partnerships
 order: 2
-description: "For more than 17 years, Ethiopian Family Search has helped adoptees, adoptive families, and biological families search for information, reconnect with…"
+description: "Your support can help with local research, rural travel, translation and lasting contact between Ethiopian adoptees and their biological families."
 ---
 
 For more than 17 years, Ethiopian Family Search has helped adoptees, adoptive families, and biological families search for information, reconnect with relatives, and understand their Ethiopian roots.

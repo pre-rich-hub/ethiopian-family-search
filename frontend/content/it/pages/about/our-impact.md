@@ -1,10 +1,12 @@
 ---
 title: "Il nostro impatto"
+seoTitle: "Il nostro impatto dal 2009"
 nav: "Il nostro impatto"
 section: about
 order: 5
 kicker: "Più di 17 anni a unire le famiglie"
 stats: true
+description: "Dal 2009: più di 250 ricerche e richieste, oltre 30 incontri familiari in Etiopia e persone seguite in più di 15 Paesi."
 ---
 
 Dall’inizio di questo lavoro, il 15 febbraio 2009, Ethiopian Family Search ha aiutato persone di tutto il mondo a cercare la propria famiglia biologica etiope, a capire le proprie origini e a ritrovare i parenti al di là della distanza e delle generazioni.

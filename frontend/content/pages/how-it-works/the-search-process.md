@@ -1,10 +1,11 @@
 ---
 title: "The Search Process"
+seoTitle: "How an Ethiopian Family Search Works"
 nav: "The Search Process"
 section: how-it-works
 order: 2
 kicker: "From Documents to Field Research"
-description: "Every Ethiopian biological family search is different. Some cases may begin with detailed records and a clear birthplace. Others may begin with only a name,…"
+description: "The ten steps of a birth family search in Ethiopia, from a free first consultation to field investigation, verified findings and reunion support."
 ---
 
 Every Ethiopian biological family search is different. Some cases may begin with detailed records and a clear birthplace. Others may begin with only a name, an old photograph, or a small amount of information.

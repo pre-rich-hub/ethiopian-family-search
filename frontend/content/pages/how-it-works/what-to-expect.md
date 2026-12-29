@@ -1,10 +1,11 @@
 ---
 title: "What to Expect"
+seoTitle: "What to Expect From a Family Search"
 nav: "What to Expect"
 section: how-it-works
 order: 3
 kicker: "A Personal and Careful Search"
-description: "Searching for an Ethiopian biological family can be a long and deeply personal process."
+description: "How long a family search in Ethiopia can take, what may be found, and what no one can guarantee. Honest expectations before you begin."
 ---
 
 Searching for an Ethiopian biological family can be a long and deeply personal process.

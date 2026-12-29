@@ -1,9 +1,11 @@
 ---
 title: "Búsqueda de la familia de nacimiento"
+seoTitle: "Búsqueda de familia biológica en Etiopía"
 nav: "Búsqueda de la familia de nacimiento"
 section: services
 order: 1
 kicker: "Encontrar a la familia biológica etíope"
+description: "Buscamos a padres, hermanos y familiares biológicos en Etiopía, con los documentos de adopción y visitas a ciudades, pueblos y kebeles."
 ---
 
 Este servicio es para personas adoptadas de Etiopía, familias adoptivas y familias que buscan a familiares etíopes de los que fueron separadas por la adopción.

@@ -1,8 +1,10 @@
 ---
 title: "Für Adoptivfamilien"
+seoTitle: "Familien mit Adoption aus Äthiopien"
 nav: "Für Adoptivfamilien"
 section: for-families
 order: 2
+description: "Wie Adoptiveltern einem Kind aus Äthiopien helfen können, seine Herkunft kennenzulernen, angefangen mit den vorhandenen Adoptionsunterlagen."
 ---
 
 Eine Adoption kann ein Kind mit einer neuen Familie verbinden und zugleich wichtige Fragen zu seinem früheren Leben offenlassen.

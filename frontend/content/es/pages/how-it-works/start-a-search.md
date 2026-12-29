@@ -1,9 +1,11 @@
 ---
 title: "Iniciar una búsqueda"
+seoTitle: "Empezar una búsqueda familiar en Etiopía"
 nav: "Iniciar una búsqueda"
 section: how-it-works
 order: 1
 kicker: "Empiece con una consulta inicial gratuita"
+description: "Cuéntenos lo que sabe: un nombre, una fecha, una foto o un pueblo. La primera consulta y la revisión de documentos son gratuitas y sin compromiso."
 ---
 
 Si busca a su familia biológica etíope, el primer paso es simplemente contactarnos.

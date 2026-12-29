@@ -1,9 +1,10 @@
 ---
 title: "For Biological Families"
+seoTitle: "Finding a Relative Adopted From Ethiopia"
 nav: "For Biological Families"
 section: for-families
 order: 3
-description: "If you are an Ethiopian biological mother, father, brother, sister, grandparent, or relative looking for a family member who was separated from you through…"
+description: "For Ethiopian parents and relatives looking for a child adopted abroad: when we may be able to help, and when we honestly cannot."
 ---
 
 If you are an Ethiopian biological mother, father, brother, sister, grandparent, or relative looking for a family member who was separated from you through adoption, you may have many questions.

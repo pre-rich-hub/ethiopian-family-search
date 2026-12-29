@@ -1,9 +1,11 @@
 ---
 title: "Wiederverbindung und Kommunikation"
+seoTitle: "Kontakt zur äthiopischen Familie"
 nav: "Wiederverbindung und Kommunikation"
 section: services
 order: 2
 kicker: "Familien vor, während und nach dem Wiedersehen unterstützen"
+description: "Wenn eine Familie gefunden ist, helfen wir bei Nachrichten, Briefen, Fotos, Videoanrufen und Übersetzung, damit beide Seiten in Kontakt bleiben."
 ---
 
 Eine leibliche Familie zu finden, ist ein wichtiger Schritt auf dem Weg der Suche. Sich mit Verwandten wieder zu verbinden, sich persönlich zu treffen und danach in Kontakt zu bleiben, kann ebenso bedeutungsvoll sein.

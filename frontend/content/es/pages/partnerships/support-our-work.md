@@ -1,8 +1,10 @@
 ---
 title: "Apoyar nuestro trabajo"
+seoTitle: "Apoyar nuestro trabajo"
 nav: "Apoyar nuestro trabajo"
 section: partnerships
 order: 2
+description: "Su apoyo puede ayudar con la investigación local, los viajes rurales, la traducción y un contacto duradero entre personas adoptadas y sus familias."
 ---
 
 Desde hace más de 17 años, Ethiopian Family Search ayuda a personas adoptadas, familias adoptivas y familias biológicas a buscar información, reencontrarse con sus familiares y entender sus raíces etíopes.

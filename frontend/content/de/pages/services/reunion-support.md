@@ -1,9 +1,11 @@
 ---
 title: "Begleitung beim Wiedersehen"
+seoTitle: "Wiedersehen mit der Familie in Äthiopien"
 nav: "Begleitung beim Wiedersehen"
 section: services
 order: 3
 kicker: "Familien in Äthiopien zusammenbringen"
+description: "Hilfe beim ersten Treffen in Äthiopien: Vorbereitung, Transport, Reisen aufs Land, Übersetzung, kulturelle Orientierung und Begleitung am Tag selbst."
 ---
 
 Nachdem eine leibliche Familie gefunden wurde, kann das persönliche Treffen einer der bedeutungsvollsten Momente auf dem Weg einer adoptierten Person sein.

@@ -1,11 +1,12 @@
 ---
 title: "Our Impact"
+seoTitle: "Our Impact: Family Searches Since 2009"
 nav: "Our Impact"
 section: about
 order: 5
 kicker: "More Than 17 Years of Connecting Families"
 stats: true
-description: "Since beginning this work on February 15, 2009, Ethiopian Family Search has helped people around the world search for their Ethiopian biological families,…"
+description: "Since 2009: more than 250 searches and inquiries, over 30 family reunions in Ethiopia, and people supported in more than 15 countries."
 ---
 
 Since beginning this work on February 15, 2009, Ethiopian Family Search has helped people around the world search for their Ethiopian biological families, understand their origins, and reconnect with relatives across distance and generations.

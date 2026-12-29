@@ -12,7 +12,7 @@ import { getDict } from '@/lib/dict';
 import { languages } from '@/lib/i18n';
 import { srcSetFor } from '@/lib/photos';
 
-export const metadata: Metadata = { title: '404 | Ethiopian Family Search', icons: { icon: '/favicon.png' } };
+export const metadata: Metadata = { title: '404 | Ethiopian Family Search', icons: { icon: '/favicon.png' }, robots: { index: false } };
 
 /** Shown for any address that doesn't exist. It has no shared layout, so it brings its own styles and logo. */
 export default function GlobalNotFound() {

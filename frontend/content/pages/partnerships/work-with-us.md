@@ -1,9 +1,10 @@
 ---
 title: "Work With Us"
+seoTitle: "Work With Us"
 nav: "Work With Us"
 section: partnerships
 order: 3
-description: "Ethiopian Family Search welcomes responsible collaboration with organizations and professionals who support Ethiopian adoptees, adoptive families, and…"
+description: "We welcome responsible collaboration with organizations and professionals who support Ethiopian adoptees, adoptive families and biological families."
 ---
 
 Ethiopian Family Search welcomes responsible collaboration with organizations and professionals who support Ethiopian adoptees, adoptive families, and biological families.

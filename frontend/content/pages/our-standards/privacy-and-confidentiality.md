@@ -1,9 +1,10 @@
 ---
 title: "Privacy & Confidentiality"
+seoTitle: "Privacy and Confidentiality"
 nav: "Privacy & Confidentiality"
 section: our-standards
 order: 1
-description: "Family searches involve personal information, adoption records, family histories, photographs, contact details, and sometimes very personal information…"
+description: "How we handle adoption records, photographs, family histories and contact details, and when information may be shared during a family search."
 ---
 
 Family searches involve personal information, adoption records, family histories, photographs, contact details, and sometimes very personal information about people’s lives.

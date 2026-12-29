@@ -1,9 +1,11 @@
 ---
 title: "Unser 17-jähriger Weg"
+seoTitle: "Unser 17-jähriger Weg"
 nav: "Unser 17-jähriger Weg"
 section: about
 order: 3
 kicker: "Siebzehn Jahre Familiensuche, Wiederverbindung und Entdeckung"
+description: "Wie aus der Bitte zweier spanischer Familien am 15. Februar 2009 mehr als siebzehn Jahre Familiensuche in ganz Äthiopien wurden."
 ---
 
 Am 15. Februar 2009 wurde eine kleine Bitte zweier spanischer Familien zum Beginn eines Weges, der seit mehr als siebzehn Jahren andauert.

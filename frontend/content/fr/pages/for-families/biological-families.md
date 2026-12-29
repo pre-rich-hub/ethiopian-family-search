@@ -1,8 +1,10 @@
 ---
 title: "Pour les familles biologiques"
+seoTitle: "Retrouver un proche adopté à l’étranger"
 nav: "Pour les familles biologiques"
 section: for-families
 order: 3
+description: "Pour les parents et proches éthiopiens qui recherchent un enfant adopté à l’étranger : quand nous pouvons aider, et quand, honnêtement, nous ne le pouvons pas."
 ---
 
 Si vous êtes une mère, un père, un frère, une sœur, un grand-parent ou un proche biologique éthiopien à la recherche d’un membre de votre famille dont vous avez été séparé(e) par l’adoption, vous avez peut-être beaucoup de questions.

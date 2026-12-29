@@ -1,8 +1,10 @@
 ---
 title: "Vie privée et confidentialité"
+seoTitle: "Vie privée et confidentialité"
 nav: "Vie privée et confidentialité"
 section: our-standards
 order: 1
+description: "Comment nous traitons les documents d’adoption, photos, histoires familiales et coordonnées, et quand des informations peuvent être partagées."
 ---
 
 Les recherches familiales font intervenir des informations personnelles, des dossiers d’adoption, des histoires familiales, des photos, des coordonnées et parfois des informations très personnelles sur la vie des gens.

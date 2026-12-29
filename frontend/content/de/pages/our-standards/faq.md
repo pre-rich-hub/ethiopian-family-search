@@ -1,8 +1,10 @@
 ---
 title: "Häufig gestellte Fragen"
+seoTitle: "Familiensuche in Äthiopien: Fragen"
 nav: "FAQ"
 section: our-standards
 order: 3
+description: "Klare Antworten zu Kosten, Dauer, Unterlagen, Vertraulichkeit, Kontakt und Wiedersehen bei der Suche nach einer leiblichen Familie in Äthiopien."
 ---
 
 ## Allgemeine Fragen

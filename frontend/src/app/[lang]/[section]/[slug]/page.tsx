@@ -9,11 +9,14 @@ import Icon from '@/components/ui/Icon';
 import Rich from '@/components/ui/Rich';
 import Toc from '@/components/article/Toc';
 import FaqFilter from '@/components/article/FaqFilter';
-import { getNav, getPage, getPages, headingsOf, renderMarkdown } from '@/lib/content';
+import CommonQuestions from '@/components/article/CommonQuestions';
+import JsonLd from '@/components/ui/JsonLd';
+import { getFaq, getNav, getPage, getPages, headingsOf, renderMarkdown } from '@/lib/content';
 import { site } from '@/lib/site';
 import { heroPhoto } from '@/lib/photos';
 import { fromParams } from '@/lib/dict';
-import { alternates, fill, loc } from '@/lib/i18n';
+import { fill, loc } from '@/lib/i18n';
+import { faqEntity, founderId, pageGraph, pageMeta, serviceNode } from '@/lib/seo';
 
 type Params = { lang: string; section: string; slug: string };
 export const dynamicParams = false;
@@ -26,15 +29,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { lang, section, slug, t } = await fromParams(params);
   const page = getPage(lang, section, slug);
   if (!page) return {};
-  const photo = heroPhoto(t, slug);
-  return {
-    title: page.title,
-    description: page.description,
-    alternates: alternates(lang, `/${section}/${slug}/`),
-    openGraph: photo?.src ? { images: [photo.src] } : undefined,
-  };
+  return pageMeta({ lang, href: `/${section}/${slug}/`, title: page.seoTitle ?? page.title, description: page.description, photo: heroPhoto(t, slug) });
 }
 
+// schema.org type of pages that have a more exact one than WebPage.
+const types: Record<string, string> = { faq: 'FAQPage', 'who-we-are': 'AboutPage', 'about-the-founder': 'ProfilePage' };
 const variants: Record<string, string> = { 'the-search-process': 'prose--steps', 'our-journey': 'prose--timeline' };
 
 export default async function ContentPage({ params }: { params: Promise<Params> }) {
@@ -50,9 +49,21 @@ export default async function ContentPage({ params }: { params: Promise<Params> 
   const headings = headingsOf(page.body);
   const isFaq = slug === 'faq';
   const isStart = slug === 'start-a-search';
+  const href = `/${page.section}/${slug}/`;
+  const isService = page.section === 'services';
 
   return (
     <>
+      <JsonLd
+        graph={[
+          ...pageGraph({
+            lang, t, href, title: page.seoTitle ?? page.title, description: page.description, photo: heroPhoto(t, slug), type: types[slug], name: page.nav,
+            crumbs: [{ href: section.href, label: section.label }],
+            extra: isFaq ? { mainEntity: faqEntity(getFaq(lang)) } : slug === 'about-the-founder' ? { mainEntity: founderId } : isService ? { mainEntity: { '@id': `${site.url}${loc(lang, href)}#service` } } : undefined,
+          }),
+          ...(isService ? [serviceNode(lang, href, page.title, page.description)] : []),
+        ]}
+      />
       <PageHero
         lang={lang}
         t={t}
@@ -96,6 +107,8 @@ export default async function ContentPage({ params }: { params: Promise<Params> 
         <article className="article">
           {isFaq && <FaqFilter t={t.faq} contact={loc(lang, '/contact/')} />}
           <div className={`prose ${variants[slug] ?? ''}`} data-prose dangerouslySetInnerHTML={{ __html: html }} />
+
+          <CommonQuestions slug={slug} lang={lang} t={t} />
 
           {page.signature && (
             <div className="signature">

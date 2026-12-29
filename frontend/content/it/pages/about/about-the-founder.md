@@ -1,11 +1,13 @@
 ---
 title: "Il fondatore"
+seoTitle: "Sisay Tilahun, fondatore"
 nav: "Il fondatore"
 section: about
 order: 2
 kicker: "Sisay Tilahun, fondatore di Ethiopian Family Search"
 lede: "Diciassette anni a unire le famiglie e le loro radici"
 signature: true
+description: "Sisay Tilahun cerca dal 2009 le famiglie biologiche delle persone adottate dall’Etiopia. Legga come ha iniziato e perché guida ancora di persona questo lavoro."
 ---
 
 Mi chiamo Sisay Tilahun, sono nato e cresciuto ad Addis Abeba, in Etiopia. Il 15 febbraio 2009 ho iniziato un percorso che sarebbe diventato una delle parti più significative della mia vita: aiutare le persone adottate dall’Etiopia e le famiglie a cercare i loro parenti biologici e a ritrovare le proprie radici etiopi.

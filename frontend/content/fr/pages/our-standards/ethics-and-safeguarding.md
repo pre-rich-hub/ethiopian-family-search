@@ -1,8 +1,10 @@
 ---
 title: "Éthique et protection"
+seoTitle: "Éthique et protection"
 nav: "Éthique et protection"
 section: our-standards
 order: 2
+description: "Les principes de nos recherches familiales en Éthiopie : respect de chacun, comptes rendus honnêtes, aucune fausse promesse et aucune pression pour un contact."
 ---
 
 La recherche familiale et la reprise de contact concernent des personnes, des familles et des communautés réelles, et parfois de nombreuses années de séparation.

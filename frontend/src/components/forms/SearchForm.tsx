@@ -83,7 +83,7 @@ export default function SearchForm({ lang, t, common }: { lang: Lang; t: Dict['s
       <input type="hidden" name="subject" value="New search request from the website" />
       <input type="hidden" name="from_name" value="Ethiopian Family Search website" />
       <input type="hidden" name="website_language" value={lang} />
-      <input type="checkbox" name="botcheck" className="visually-hidden" tabIndex={-1} autoComplete="off" />
+      <input type="checkbox" name="botcheck" className="visually-hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
       <ol className="sf__progress" aria-label={t.progress}>
         {steps.map((s, i) => (

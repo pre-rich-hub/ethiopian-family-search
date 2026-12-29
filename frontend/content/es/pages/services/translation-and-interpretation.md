@@ -1,9 +1,11 @@
 ---
 title: "Traducción e interpretación"
+seoTitle: "Traducción del amárico para familias"
 nav: "Traducción e interpretación"
 section: services
 order: 4
 kicker: "Unir a las familias más allá de los idiomas"
+description: "Traducción entre inglés, amárico y otras lenguas etíopes para cartas, mensajes, llamadas, videollamadas y encuentros familiares."
 ---
 
 Encontrar a una familia biológica suele ser solo el comienzo de un vínculo para toda la vida. Sin embargo, las diferencias de idioma y la distancia pueden dificultar la comunicación entre las personas adoptadas y sus familiares biológicos etíopes.

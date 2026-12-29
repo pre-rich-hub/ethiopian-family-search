@@ -1,12 +1,13 @@
 ---
 title: "About the Founder"
+seoTitle: "Sisay Tilahun, Founder"
 nav: "About the Founder"
 section: about
 order: 2
 kicker: "Sisay Tilahun, founder of Ethiopian Family Search"
 lede: "Seventeen years of connecting families and their roots"
 signature: true
-description: "My name is Sisay Tilahun, and I was born and raised in Addis Ababa, Ethiopia. On February 15, 2009, I began a journey that would become one of the most…"
+description: "Sisay Tilahun has searched for the birth families of Ethiopian adoptees since 2009. Read how he began and why he still leads the work himself."
 ---
 
 My name is Sisay Tilahun, and I was born and raised in Addis Ababa, Ethiopia. On February 15, 2009, I began a journey that would become one of the most meaningful parts of my life: helping Ethiopian adoptees and families search for their biological relatives and reconnect with their Ethiopian roots.

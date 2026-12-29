@@ -1,8 +1,10 @@
 ---
 title: "Para personas adoptadas"
+seoTitle: "Adoptados en Etiopía: buscar a su familia"
 nav: "Para personas adoptadas"
 section: for-families
 order: 1
+description: "¿Fue adoptado en Etiopía? Vea cómo buscar a su familia de nacimiento, qué información ayuda y cómo tener contacto al ritmo que usted elija."
 ---
 
 Si nació en Etiopía y le adoptaron en otro país, quizá tenga preguntas sobre de dónde viene, quién es su familia biológica y qué ocurrió antes y después de su adopción.

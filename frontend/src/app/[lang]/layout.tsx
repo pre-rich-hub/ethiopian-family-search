@@ -9,11 +9,13 @@ import '../styles/pages.css';
 import '../styles/forms.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import JsonLd from '@/components/ui/JsonLd';
 import Reveal from '@/components/ui/Reveal';
 import WhatsAppFloat from '@/components/layout/WhatsAppFloat';
 import { getNav } from '@/lib/content';
 import { fromParams, getDict } from '@/lib/dict';
 import { isLang, languages } from '@/lib/i18n';
+import { siteGraph } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 type Params = { lang: string };
@@ -28,7 +30,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: { default: `${site.name}: ${t.meta.titleDefault}`, template: `%s | ${site.name}` },
     description: t.meta.description,
     icons: { icon: '/favicon.png', apple: '/apple-touch-icon.png' },
-    openGraph: { type: 'website', siteName: site.name, locale: lang, images: ['/photos/ethiopian-family-search-3.jpg'] },
+    // Lets search engines and AI answers show large photos and full excerpts.
+    robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
   };
 }
 
@@ -43,6 +46,7 @@ export default async function RootLayout({ children, params }: { children: React
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
       <body>
+        <JsonLd graph={siteGraph(lang, t)} />
         <a className="skip" href="#main">{t.common.skip}</a>
         <Header nav={getNav(lang)} lang={lang} t={t.header} common={t.common} />
         <main id="main">{children}</main>

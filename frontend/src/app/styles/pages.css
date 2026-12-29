@@ -172,3 +172,8 @@ h2.tcard__title { margin-bottom: 0.6rem; font-size: clamp(1.5rem, 2vw, 1.75rem);
 .nf p { color: rgba(255, 255, 255, 0.92); max-width: 50ch; }
 .nf ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
 .nf .text-link { padding: 0.6rem 1.2rem; border: 0; border-radius: 999px; background: rgba(255, 255, 255, 0.14); color: #fff; backdrop-filter: blur(6px); }
+
+/* Answers from the FAQ page at the end of other pages */
+.common { margin-top: 3.5rem; }
+.common details > div { padding-inline: 1.4rem; }
+.common details[open] > div > :last-child { padding-bottom: 1.2rem; }

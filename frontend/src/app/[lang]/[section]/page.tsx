@@ -3,11 +3,13 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import PageHero from '@/components/layout/PageHero';
 import CtaBand from '@/components/layout/CtaBand';
+import JsonLd from '@/components/ui/JsonLd';
 import Photo from '@/components/ui/Photo';
 import Icon from '@/components/ui/Icon';
 import { getNav } from '@/lib/content';
 import { fromParams } from '@/lib/dict';
-import { alternates, fill } from '@/lib/i18n';
+import { fill } from '@/lib/i18n';
+import { itemList, pageGraph, pageMeta } from '@/lib/seo';
 import { sectionKeys } from '@/lib/site';
 import { heroPhoto } from '@/lib/photos';
 
@@ -16,9 +18,9 @@ export const dynamicParams = false;
 export const generateStaticParams = () => sectionKeys.map((section) => ({ section }));
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
-  const { lang, section } = await fromParams(params);
+  const { lang, section, t } = await fromParams(params);
   const s = getNav(lang).find((x) => x.key === section);
-  return s ? { title: s.label, description: s.intro, alternates: alternates(lang, `/${s.key}/`) } : {};
+  return s ? pageMeta({ lang, href: `/${s.key}/`, ...t.seo[s.key], photo: heroPhoto(t, slugOf(s.links[0].href)) }) : {};
 }
 
 const slugOf = (href: string) => href.split('/').filter(Boolean).pop()!;
@@ -31,6 +33,7 @@ export default async function SectionPage({ params }: { params: Promise<Params> 
 
   return (
     <>
+      <JsonLd graph={pageGraph({ lang, t, href: `/${s.key}/`, ...t.seo[s.key], photo: cover, type: 'CollectionPage', name: s.label, extra: { mainEntity: itemList(s.links) } })} />
       <PageHero lang={lang} t={t} title={s.label} eyebrow={fill(t.page.pages, { n: s.links.length })} lede={s.intro} photo={cover} />
       <section className="section">
         <div className="wrap">
@@ -46,7 +49,7 @@ export default async function SectionPage({ params }: { params: Promise<Params> 
                     </div>
                     <div className="tcard__body">
                       <span className="tcard__kind">{s.label}</span>
-                      <h3>{l.label}</h3>
+                      <h2 className="tcard__title">{l.label}</h2>
                       <p>{l.blurb}</p>
                       <div className="tcard__foot">
                         <span />

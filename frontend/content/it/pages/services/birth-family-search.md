@@ -1,9 +1,11 @@
 ---
 title: "Ricerca della famiglia d’origine"
+seoTitle: "Ricerca della famiglia biologica in Etiopia"
 nav: "Ricerca della famiglia d’origine"
 section: services
 order: 1
 kicker: "Trovare la famiglia biologica etiope"
+description: "Cerchiamo genitori, fratelli, sorelle e parenti biologici in Etiopia, con i documenti di adozione e visite in città, villaggi e kebele."
 ---
 
 Questo servizio è per persone adottate dall’Etiopia, famiglie adottive e famiglie che cercano parenti etiopi da cui sono state separate dall’adozione.

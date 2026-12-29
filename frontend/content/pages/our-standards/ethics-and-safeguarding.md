@@ -1,9 +1,10 @@
 ---
 title: "Ethics & Safeguarding"
+seoTitle: "Ethics and Safeguarding"
 nav: "Ethics & Safeguarding"
 section: our-standards
 order: 2
-description: "Family tracing and reconnection involve real people, families, communities, and sometimes many years of separation."
+description: "The principles behind our family searches in Ethiopia: respect for every person, honest reporting, no false promises and no pressure to make contact."
 ---
 
 Family tracing and reconnection involve real people, families, communities, and sometimes many years of separation.

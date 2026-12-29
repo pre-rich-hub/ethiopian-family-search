@@ -1,9 +1,11 @@
 ---
 title: "Reencuentro y comunicación"
+seoTitle: "Contacto con su familia etíope"
 nav: "Reencuentro y comunicación"
 section: services
 order: 2
 kicker: "Apoyar a las familias antes, durante y después del reencuentro"
+description: "Cuando se encuentra a la familia, ayudamos con mensajes, cartas, fotos, videollamadas y traducción para que ambas partes sigan en contacto."
 ---
 
 Encontrar a una familia biológica es un paso importante en el camino de la búsqueda. Reencontrarse con los familiares, conocerse en persona y mantener después la comunicación puede ser igual de significativo.

@@ -1,9 +1,11 @@
 ---
 title: "Commencer une recherche"
+seoTitle: "Commencer une recherche en Éthiopie"
 nav: "Commencer une recherche"
 section: how-it-works
 order: 1
 kicker: "Commencez par une première consultation gratuite"
+description: "Dites-nous ce que vous savez : un nom, une date, une photo ou un village. La première consultation et l’examen des documents sont gratuits et sans engagement."
 ---
 
 Si vous recherchez votre famille biologique éthiopienne, la première étape est simplement de nous contacter.

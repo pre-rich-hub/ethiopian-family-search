@@ -1,9 +1,11 @@
 ---
 title: "Qué esperar"
+seoTitle: "Qué esperar de una búsqueda familiar"
 nav: "Qué esperar"
 section: how-it-works
 order: 3
 kicker: "Una búsqueda personal y cuidadosa"
+description: "Cuánto puede durar una búsqueda familiar en Etiopía, qué se puede encontrar y qué nadie puede garantizar. Expectativas sinceras antes de empezar."
 ---
 
 Buscar a una familia biológica etíope puede ser un proceso largo y profundamente personal.

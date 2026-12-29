@@ -41,7 +41,7 @@ export default function ContactForm({ lang, t, common }: { lang: Lang; t: Dict['
     <form ref={form} className="cf" noValidate onSubmit={onSubmit}>
       <input type="hidden" name="subject" value="New message from the website" />
       <input type="hidden" name="website_language" value={lang} />
-      <input type="checkbox" name="botcheck" className="visually-hidden" tabIndex={-1} autoComplete="off" />
+      <input type="checkbox" name="botcheck" className="visually-hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
       <div className="cf__row">
         <label className="field">{t.name}<input name="name" autoComplete="name" required /></label>
         <label className="field">{common.email}<input name="email" type="email" autoComplete="email" required /></label>

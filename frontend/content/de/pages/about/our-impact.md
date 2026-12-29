@@ -1,10 +1,12 @@
 ---
 title: "Unsere Wirkung"
+seoTitle: "Unsere Wirkung seit 2009"
 nav: "Unsere Wirkung"
 section: about
 order: 5
 kicker: "Mehr als 17 Jahre, in denen wir Familien verbinden"
 stats: true
+description: "Seit 2009: mehr als 250 Suchen und Anfragen, über 30 Wiedersehen von Familien in Äthiopien und Begleitung für Menschen in mehr als 15 Ländern."
 ---
 
 Seit dem Beginn dieser Arbeit am 15. Februar 2009 hat Ethiopian Family Search Menschen auf der ganzen Welt geholfen, nach ihren äthiopischen leiblichen Familien zu suchen, ihre Herkunft zu verstehen und sich über Entfernung und Generationen hinweg wieder mit Verwandten zu verbinden.

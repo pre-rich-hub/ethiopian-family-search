@@ -1,9 +1,10 @@
 ---
 title: "For Adoptees"
+seoTitle: "Ethiopian Adoptees: Find Your Birth Family"
 nav: "For Adoptees"
 section: for-families
 order: 1
-description: "If you were born in Ethiopia and adopted to another country, you may have questions about where you came from, who your biological family is, and what…"
+description: "Adopted from Ethiopia? See how to look for your birth family, which information helps, and how contact can happen at a pace you choose."
 ---
 
 If you were born in Ethiopia and adopted to another country, you may have questions about where you came from, who your biological family is, and what happened before and after your adoption.

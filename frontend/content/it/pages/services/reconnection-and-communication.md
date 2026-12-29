@@ -1,9 +1,11 @@
 ---
 title: "Ricongiungimento e comunicazione"
+seoTitle: "Restare in contatto con la famiglia etiope"
 nav: "Ricongiungimento e comunicazione"
 section: services
 order: 2
 kicker: "Sostenere le famiglie prima, durante e dopo l’incontro"
+description: "Quando la famiglia viene trovata, aiutiamo con messaggi, lettere, fotografie, videochiamate e traduzioni, perché tutti possano restare in contatto."
 ---
 
 Trovare una famiglia biologica è un passo importante nel percorso di ricerca. Ritrovare i parenti, incontrarsi di persona e restare in contatto in seguito può essere altrettanto significativo.

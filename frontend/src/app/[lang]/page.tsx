@@ -10,15 +10,16 @@ import Impact from '@/components/home/Impact';
 import Words from '@/components/home/Words';
 import Promises from '@/components/home/Promises';
 import Quote from '@/components/home/Quote';
+import JsonLd from '@/components/ui/JsonLd';
 import CtaBand from '@/components/layout/CtaBand';
 import { fromParams } from '@/lib/dict';
-import { alternates } from '@/lib/i18n';
+import { pageGraph, pageMeta } from '@/lib/seo';
 
 type Props = { params: Promise<{ lang: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { lang } = await fromParams(params);
-  return { alternates: alternates(lang, '/') };
+  const { lang, t } = await fromParams(params);
+  return pageMeta({ lang, href: '/', ...t.seo.home });
 }
 
 /** Homepage. Each section is a file in components/home; its text is in messages/<language>.json under "home". */
@@ -26,6 +27,7 @@ export default async function Home({ params }: Props) {
   const { lang, t } = await fromParams(params);
   return (
     <>
+      <JsonLd graph={pageGraph({ lang, t, href: '/', ...t.seo.home })} />
       <Hero lang={lang} t={t} />
       <Paths lang={lang} t={t} />
       <Welcome lang={lang} t={t} />

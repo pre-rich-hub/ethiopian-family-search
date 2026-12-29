@@ -1,8 +1,10 @@
 ---
 title: "Mission und Werte"
+seoTitle: "Unsere Mission und Werte"
 nav: "Mission und Werte"
 section: about
 order: 4
+description: "Wir helfen Adoptierten aus Äthiopien, Adoptivfamilien und leiblichen Familien, wahre Informationen zu finden und respektvoll wieder in Kontakt zu kommen."
 ---
 
 ## Unsere Mission
