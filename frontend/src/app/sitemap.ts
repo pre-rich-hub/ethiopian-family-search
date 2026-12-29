@@ -3,6 +3,8 @@ import { getPages, getPosts } from '@/lib/content';
 import { languages, loc } from '@/lib/i18n';
 import { sectionKeys, site } from '@/lib/site';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     '/',

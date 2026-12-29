@@ -1,7 +1,7 @@
 export const site = {
   name: 'Ethiopian Family Search',
-  url: 'https://ethiopianfamilysearch.net',
-  email: 'info@ethiopianfamilysearch.net',
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://ethiopianfamilysearch.com',
+  email: 'info@ethiopianfamilysearch.com',
   emailAlt: 'ethiopianorigins@gmail.com',
   phone: '+251 913 481317',
   phoneHref: 'tel:+251913481317',

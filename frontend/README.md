@@ -79,29 +79,18 @@ rebuild. Without a key, the forms say they aren't connected yet and point people
 
 ## Deploy
 
-Live at https://ethiopian-family-search.vercel.app (Vercel project `ethiopian-family-search`, linked from this folder). To redeploy, run `vercel deploy --prod` inside `frontend/`. Any Node host also works with `npm run build && npm run start`.
+The live site is https://ethiopianfamilysearch.com, served as plain files from `public_html` on the cPanel hosting.
 
-## Connect the domain (ethiopianfamilysearch.net)
+1. `npm run build:static` makes `site-static.zip` (set `NEXT_PUBLIC_WEB3FORMS_KEY` first, or the forms don't send).
+2. Upload it to a private folder in cPanel, extract it, and copy the files into `public_html`.
+3. **Don't overwrite the live `.htaccess`.** It also holds the host's PHP settings and the redirect to https. A copy is in
+   `~/efs-private/https.htaccess` on the server.
 
-The site already uses `https://ethiopianfamilysearch.net` for canonical links, the sitemap and robots.txt (`url` in
-`src/lib/site.ts`), and old WordPress addresses redirect to their new pages (`next.config.ts`).
+The host's virus scanner rejects small zips that contain only a few `.js` files. Upload the whole zip, not small parts.
 
-DNS as of 2026-12-25: nameservers `ns1`–`ns4.hosthabesha.com`; `@` and `www` point to the old WordPress host.
+A copy also runs at https://ethiopian-family-search.vercel.app (`vercel deploy --prod` inside `frontend/`).
 
-1. Set `NEXT_PUBLIC_WEB3FORMS_KEY` in the Vercel project (Production) and deploy. Without it, the forms don't send.
-2. Back up the WordPress site if anything on it is still needed.
-3. Add `ethiopianfamilysearch.net` and `www.ethiopianfamilysearch.net` to the Vercel project, with `www` redirecting to the
-   main address. Vercel then shows the exact records to use.
-4. In the HostHabesha DNS panel, change only the website records:
+## The old .net address
 
-   | Name | Now | Change to |
-   |---|---|---|
-   | `@` A | `185.151.30.206` | the A value Vercel shows |
-   | `@` AAAA | `2a07:7800::206` | **delete**, or some visitors keep reaching the old site |
-   | `www` A | `185.151.30.206` | delete, then add the CNAME Vercel shows (also delete any `www` AAAA) |
-
-5. **Leave the email records alone**, or info@ethiopianfamilysearch.net stops working: MX `mx.stackmail.com`, the TXT record
-   starting `v=spf1`, and `mail`. Don't switch nameservers unless these are copied first. Keep the old hosting plan if the
-   mailboxes belong to it.
-6. Check with `vercel domains verify ethiopianfamilysearch.net --project ethiopian-family-search` (needs a recent CLI). The records are cached for
-   about an hour. Vercel issues the HTTPS certificate by itself.
+`next.config.ts` sends every page of ethiopianfamilysearch.net to the same page on .com. It takes effect in the Vercel project
+that serves .net. The .net DNS is at HostHabesha, so removing the domain there also stops these redirects and its email.
