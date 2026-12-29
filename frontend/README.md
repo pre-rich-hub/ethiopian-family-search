@@ -97,7 +97,7 @@ A copy also runs at https://ethiopian-family-search.vercel.app (`vercel deploy -
   menu sections, blog, contact and testimonials are under `seo` in `src/messages/<language>.json`.
 - `/llms.txt` and `/llms-full.txt` (`src/lib/llms.ts`) are plain-text versions of the site for AI assistants.
 - "Common questions" on a page repeats answers from the FAQ page; `CommonQuestions.tsx` lists which ones.
-- A new page photo also needs a 1200 x 630 version in `public/photos/og/`.
+- After adding a photo to `public/photos/`, run `npm run photos` (needs ImageMagick) and add its size to `src/lib/photo-sizes.json`.
 - `npm run check:seo` checks all built pages. Run it after `npm run build:static`.
 
 ## The old .net address

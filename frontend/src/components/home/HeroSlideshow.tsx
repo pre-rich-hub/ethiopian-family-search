@@ -16,8 +16,16 @@ const SHOT = 5000;
 export default function HeroSlideshow({ slides }: { slides: Slide[] }) {
   const [index, setIndex] = useState(0);
   const [prev, setPrev] = useState<number | null>(null);
-  const [ready, setReady] = useState(2);
+  const [ready, setReady] = useState(1);
   const images = useRef<(HTMLImageElement | null)[]>([]);
+
+  // The second photo waits until the page itself has loaded.
+  useEffect(() => {
+    const more = () => setReady((r) => Math.max(r, 2));
+    if (document.readyState === 'complete') more();
+    else window.addEventListener('load', more, { once: true });
+    return () => window.removeEventListener('load', more);
+  }, []);
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;

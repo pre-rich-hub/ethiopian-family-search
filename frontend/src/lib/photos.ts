@@ -43,26 +43,27 @@ function sizeOf(src?: string) {
 }
 
 /**
- * Responsive sources for a photo in public/photos: sm (fits 1000 px), md (fits 1600 px) and the full file
- * (up to 2560 px wide). Widths are the files' true widths, so browsers never pick one that is too small.
+ * Responsive WebP sources for a photo in public/photos: sm (fits 1000 px), md (fits 1600 px) and lg (full size, up to
+ * 2560 px wide). Widths are the files' true widths, so browsers never pick one that is too small. The JPEG itself is
+ * the fallback. `npm run photos` makes the WebP files.
  */
 export function srcSetFor(src?: string) {
   const size = sizeOf(src);
   if (!src || !size) return undefined;
   const [w, h] = size;
-  const file = src.slice('/photos/'.length);
+  const file = src.slice('/photos/'.length).replace(/\.jpg$/, '.webp');
   const fit = (box: number) => Math.round(w * Math.min(1, box / Math.max(w, h)));
-  const entries: [string, number][] = [[`/photos/sm/${file}`, fit(1000)], [`/photos/md/${file}`, fit(1600)], [src, w]];
+  const entries: [string, number][] = [[`/photos/sm/${file}`, fit(1000)], [`/photos/md/${file}`, fit(1600)], [`/photos/lg/${file}`, w]];
   return entries.filter(([, width], i) => i === 0 || width > entries[i - 1][1]).map(([url, width]) => `${url} ${width}w`).join(', ');
 }
 
 /**
  * `sizes` for a photo that covers the whole screen. On tall screens the photo is drawn wider than the screen and
- * cropped, so its width follows the screen height. Phones ask for a little less, to save data.
+ * cropped, so its width follows the screen height. Phones ask for less, to save data: the photo is under a dark wash.
  */
 export function coverSizes(src?: string) {
   const size = sizeOf(src);
   if (!size) return '100vw';
   const r = size[0] / size[1];
-  return `(max-width: 700px) max(100vw, ${(80 * r).toFixed(1)}vh), max(100vw, ${(100 * r).toFixed(1)}vh)`;
+  return `(max-width: 700px) max(100vw, ${(48 * r).toFixed(1)}vh), max(100vw, ${(100 * r).toFixed(1)}vh)`;
 }
