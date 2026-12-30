@@ -1,10 +1,8 @@
-/** Sends a form to Web3Forms (free, no backend), which emails the client. Key: NEXT_PUBLIC_WEB3FORMS_KEY in .env. */
-export const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? '';
-
+/** Sends a form to public/send.php on our own hosting, which emails it to the office. */
 export async function sendForm(form: HTMLFormElement) {
-  const payload: Record<string, string> = { access_key: WEB3FORMS_KEY };
+  const payload: Record<string, string> = {};
   for (const [k, v] of new FormData(form).entries()) payload[k] = payload[k] ? `${payload[k]}, ${v}` : String(v);
-  const res = await fetch('https://api.web3forms.com/submit', {
+  const res = await fetch('/send.php', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify(payload),

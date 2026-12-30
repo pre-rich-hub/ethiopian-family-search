@@ -392,7 +392,6 @@
   "send": "Invia il messaggio",
   "badEmail": "Inserisca un indirizzo e-mail come nome@example.com.",
   "missing": "Inserisca nome, e-mail e messaggio.",
-  "notConnected": "Il modulo non è ancora collegato. Ci scriva via e-mail o WhatsApp.",
   "sent": "Messaggio inviato. Risponderemo via e-mail.",
   "failed": "Non è stato possibile inviare il messaggio. Riprovi oppure ci contatti via e-mail o WhatsApp."
  },

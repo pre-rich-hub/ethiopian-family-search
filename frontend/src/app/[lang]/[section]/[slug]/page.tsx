@@ -160,7 +160,7 @@ export default async function ContentPage({ params }: { params: Promise<Params> 
                 <Rich text={fill(t.page.requestAlt, { email: site.email })} links={{ whatsapp: site.whatsapp, mail: `mailto:${site.email}` }} />
               </p>
             </div>
-            <SearchForm lang={lang} t={{ ...t.searchForm, badEmail: t.contactForm.badEmail, notConnected: t.contactForm.notConnected }} common={t.common} />
+            <SearchForm lang={lang} t={{ ...t.searchForm, badEmail: t.contactForm.badEmail }} common={t.common} />
           </div>
         </section>
       )}

@@ -74,14 +74,15 @@ All pages exist in five languages: English without a prefix, the others under `/
 
 ## Forms
 
-Both forms send through [Web3Forms](https://web3forms.com). Copy `.env.example` to `.env`, set `NEXT_PUBLIC_WEB3FORMS_KEY`, then
-rebuild. Without a key, the forms say they aren't connected yet and point people to email and WhatsApp.
+Both forms post to `public/send.php`, which emails them to info@ethiopianfamilysearch.com from the cPanel hosting. No outside
+service or key is involved. A new form field must be added to `FIELDS` in that file. The forms need PHP, so they only send on the
+live site, not in `npm run dev` or on Vercel.
 
 ## Deploy
 
 The live site is https://ethiopianfamilysearch.com, served as plain files from `public_html` on the cPanel hosting.
 
-1. `npm run build:static` makes `site-static.zip` (set `NEXT_PUBLIC_WEB3FORMS_KEY` first, or the forms don't send).
+1. `npm run build:static` makes `site-static.zip`.
 2. Upload it to a private folder in cPanel, extract it, and copy the files into `public_html`.
 3. **Don't overwrite the live `.htaccess`.** It also holds the host's PHP settings and the redirect to https. A copy is in
    `~/efs-private/https.htaccess` on the server.

@@ -194,7 +194,6 @@
   "send": "Send message",
   "badEmail": "Enter an email address like name@example.com.",
   "missing": "Fill in your name, email and message.",
-  "notConnected": "The form isn’t connected yet. Please write to us by email or WhatsApp.",
   "sent": "Message sent. We’ll reply by email.",
   "failed": "Your message could not be sent. Try again, or contact us by email or WhatsApp."
  },

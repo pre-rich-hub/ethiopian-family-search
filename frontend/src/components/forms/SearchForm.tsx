@@ -7,12 +7,12 @@ import messages from '@/messages/en.json';
 import type { Dict } from '@/lib/dict';
 import { fill, type Lang } from '@/lib/i18n';
 import { site } from '@/lib/site';
-import { WEB3FORMS_KEY, sendForm } from '@/lib/web3forms';
+import { sendForm } from '@/lib/send-form';
 
 /** Choices are shown in the visitor's language; the email to the office always gets the English wording. */
 const en = messages.searchForm;
 
-export default function SearchForm({ lang, t, common }: { lang: Lang; t: Dict['searchForm'] & { badEmail: string; notConnected: string }; common: Dict['common'] }) {
+export default function SearchForm({ lang, t, common }: { lang: Lang; t: Dict['searchForm'] & { badEmail: string }; common: Dict['common'] }) {
   const steps = t.steps;
   const form = useRef<HTMLFormElement>(null);
   const [step, setStep] = useState(0);
@@ -53,10 +53,6 @@ export default function SearchForm({ lang, t, common }: { lang: Lang; t: Dict['s
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!validate()) return;
-    if (!WEB3FORMS_KEY) {
-      fail(t.notConnected);
-      return;
-    }
     setSending(true);
     try {
       await sendForm(form.current!);
@@ -81,7 +77,6 @@ export default function SearchForm({ lang, t, common }: { lang: Lang; t: Dict['s
   return (
     <form ref={form} className="sf" noValidate onSubmit={onSubmit}>
       <input type="hidden" name="subject" value="New search request from the website" />
-      <input type="hidden" name="from_name" value="Ethiopian Family Search website" />
       <input type="hidden" name="website_language" value={lang} />
       <input type="checkbox" name="botcheck" className="visually-hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
 

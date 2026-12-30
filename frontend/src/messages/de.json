@@ -392,7 +392,6 @@
   "send": "Nachricht senden",
   "badEmail": "Geben Sie eine E-Mail-Adresse wie name@example.com ein.",
   "missing": "Geben Sie Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht ein.",
-  "notConnected": "Das Formular ist noch nicht verbunden. Bitte schreiben Sie uns per E-Mail oder WhatsApp.",
   "sent": "Nachricht gesendet. Wir antworten per E-Mail.",
   "failed": "Ihre Nachricht konnte nicht gesendet werden. Versuchen Sie es erneut oder kontaktieren Sie uns per E-Mail oder WhatsApp."
  },

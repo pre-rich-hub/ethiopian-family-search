@@ -5,7 +5,7 @@ import Icon from '@/components/ui/Icon';
 import en from '@/messages/en.json';
 import type { Dict } from '@/lib/dict';
 import type { Lang } from '@/lib/i18n';
-import { WEB3FORMS_KEY, sendForm } from '@/lib/web3forms';
+import { sendForm } from '@/lib/send-form';
 
 export default function ContactForm({ lang, t, common }: { lang: Lang; t: Dict['contactForm']; common: Dict['common'] }) {
   const form = useRef<HTMLFormElement>(null);
@@ -19,10 +19,6 @@ export default function ContactForm({ lang, t, common }: { lang: Lang; t: Dict['
     if (missing) {
       setStatus({ msg: missing.type === 'email' && missing.value ? t.badEmail : t.missing });
       missing.focus();
-      return;
-    }
-    if (!WEB3FORMS_KEY) {
-      setStatus({ msg: t.notConnected });
       return;
     }
     setSending(true);

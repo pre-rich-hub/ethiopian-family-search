@@ -394,7 +394,6 @@
   "send": "Enviar mensaje",
   "badEmail": "Introduzca un correo electrónico como nombre@example.com.",
   "missing": "Escriba su nombre, su correo electrónico y su mensaje.",
-  "notConnected": "El formulario aún no está conectado. Escríbanos por correo electrónico o WhatsApp.",
   "sent": "Mensaje enviado. Le responderemos por correo electrónico.",
   "failed": "No se ha podido enviar su mensaje. Inténtelo de nuevo o contáctenos por correo electrónico o WhatsApp."
  },
