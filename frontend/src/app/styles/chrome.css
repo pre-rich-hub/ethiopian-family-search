@@ -37,7 +37,7 @@
 .nav > ul { display: flex; gap: 0.3rem; margin: 0; padding: 0; list-style: none; }
 .nav__item { position: relative; }
 .nav__top {
-  display: flex; align-items: center; gap: 0.3rem; padding: 0.55rem 0.85rem; border-radius: 999px;
+  display: flex; align-items: center; gap: 0.1rem; padding: 0.55rem 0.7rem; border-radius: 999px;
   font-size: 1rem; font-weight: 700; white-space: nowrap; opacity: 0.95;
   transition: background 0.3s, color 0.3s;
 }
@@ -46,6 +46,9 @@
 .nav__top.is-active { background: rgba(255, 255, 255, 0.2); }
 .header.is-solid .nav__top.is-active { background: var(--bg-2); color: var(--accent); }
 
+/* Arrow on items with a dropdown; it turns while the dropdown is open */
+.nav__top .icon { flex: none; width: 1em; height: 1em; margin-right: -0.3em; stroke-width: 2.4; transition: transform 0.3s var(--ease); }
+.nav__item:not(.is-dismissed):hover .nav__top .icon, .nav__item:not(.is-dismissed):has(:focus-visible) .nav__top .icon { transform: rotate(180deg); }
 .nav__drop {
   position: absolute; top: calc(100% + 0.6rem); left: 50%; width: 330px; translate: -50% 0;
   padding: 1.3rem; border-radius: 20px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow-lg);
@@ -213,13 +216,24 @@
 @media (max-width: 480px) { .lang summary { padding: 0 0.7rem; } .header__actions { gap: 0.5rem; } }
 @media (max-width: 370px) { .lang summary .icon { display: none; } }
 
-/* Other languages have longer menu labels, so the desktop menu is a little tighter on laptop screens */
+/* The desktop menu is tighter on small laptops, and in other languages, whose labels are longer.
+   Below the width where a language fits on one line, it keeps the menu button. */
 .header__logo { flex-shrink: 0; }
-@media (min-width: 1280px) and (max-width: 1480px) {
+@media (min-width: 1280px) and (max-width: 1365px) {
+  .nav > ul { gap: 0; }
+  .nav__top { padding-inline: 0.45rem; font-size: 0.96rem; }
+}
+@media (min-width: 1280px) {
   html:not([lang^='en']) .nav > ul { gap: 0; }
-  html:not([lang^='en']) .nav__top { padding-inline: 0.62rem; font-size: 0.98rem; white-space: nowrap; }
+  html:not([lang^='en']) .nav__top { padding-inline: 0.45rem; font-size: 0.98rem; }
+  html:is([lang^='de'], [lang^='es']) .nav__top { font-size: 0.94rem; }
+  html:is([lang^='de'], [lang^='es']) .header__bar { gap: 1rem; }
 }
 @media (min-width: 1280px) and (max-width: 1339px) {
   html:not([lang^='en']) .nav { display: none; }
   html:not([lang^='en']) .burger { display: grid; }
+}
+@media (min-width: 1280px) and (max-width: 1439px) {
+  html[lang^='es'] .nav { display: none; }
+  html[lang^='es'] .burger { display: grid; }
 }

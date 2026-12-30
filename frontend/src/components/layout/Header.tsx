@@ -74,6 +74,7 @@ export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang
               >
                 <Link className={`nav__top${activeKey === s.key ? ' is-active' : ''}`} href={s.href} aria-current={current(s.href)}>
                   {s.label}
+                  <Icon name="chevron" />
                 </Link>
                 <div className="nav__drop">
                   <p className="nav__intro">{s.intro}</p>
