@@ -543,6 +543,23 @@
   "text": "Es posible que la dirección cambiara al renovar el sitio. Estas páginas son un buen lugar para continuar:",
   "faq": "Preguntas frecuentes"
  },
+ "heritageGallery": {
+  "eyebrow": "Fotos",
+  "title": "Momentos de *viajes a los orígenes*",
+  "alts": {
+   "church-group": "Un grupo en viaje a los orígenes en el muro delante de una colorida iglesia octogonal",
+   "stone-steps": "Cuatro personas abrazadas delante de una amplia escalinata de piedra",
+   "lalibela": "Sisay con visitantes sobre la iglesia de San Jorge, excavada en la roca, en Lalibela",
+   "ethiopia-wall": "Sisay con visitantes delante de un muro con la palabra Etiopía tallada en letras ge’ez",
+   "garden-group": "Un grupo en viaje a los orígenes delante de un palacio en un jardín",
+   "garden-visit": "Sisay con cinco visitantes en un día soleado delante de un palacio en un jardín",
+   "africa-wall": "Sisay con tres visitantes junto a un muro con un mapa de África en relieve",
+   "painted-church": "Sisay con tres visitantes delante de las puertas pintadas de una iglesia etíope",
+   "dorze-house": "Visitantes delante de una alta casa tradicional dorze entre la niebla",
+   "family-circle": "Visitantes y familias etíopes sentados en círculo alrededor de una mesa en un patio",
+   "harari-home": "Sisay con visitantes en una casa tradicional harari, con las paredes cubiertas de cestas y platos pintados"
+  }
+ },
  "photos": {
   "adoption-documents": {
    "label": "Revisión de documentos",

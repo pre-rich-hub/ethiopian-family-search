@@ -93,6 +93,13 @@
 .faqsearch p { margin-top: 1rem; color: var(--ink-2); }
 .faqsearch a { color: var(--accent); font-weight: 700; }
 
+/* ---------- Heritage trips photos ---------- */
+.gallery, .gallery__row { display: flex; gap: clamp(0.6rem, 1.2vw, 1rem); }
+.gallery { flex-direction: column; }
+.gallery__photo { flex: 1 1 0; min-width: 0; border-radius: var(--r-sm); }
+/* Phones: wide photos fill the line, tall ones sit in pairs. */
+@media (max-width: 699px) { .gallery__row { flex-wrap: wrap; } .gallery__photo { flex-basis: 100%; } .gallery__photo--tall { flex-basis: 40%; } .gallery__photo--tall:first-child:has(+ :not(.gallery__photo--tall)) { flex-basis: 100%; } }
+
 /* ---------- Start a search ---------- */
 .request__inner { display: grid; gap: 3rem; }
 @media (min-width: 1000px) { .request__inner { grid-template-columns: 0.85fr 1.25fr; gap: 4rem; align-items: start; } .request__intro { position: sticky; top: 100px; } }

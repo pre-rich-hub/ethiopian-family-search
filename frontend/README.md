@@ -66,6 +66,7 @@ All pages exist in five languages: English without a prefix, the others under `/
 | Contact details and figures | `src/lib/site.ts` |
 | Testimonials, promises, all interface text | `src/messages/<language>.json` |
 | Page photos | `src/lib/photos.ts`; homepage photos in `src/components/home/` (`shots` in `Hero.tsx` is the opening film). Each photo has three sizes: `public/photos/sm/` (1000 px), `md/` (1600 px) and the full HD file (up to 2560 px). Add new photos to `src/lib/photo-sizes.json` |
+| Heritage trips gallery | `src/lib/heritage-gallery.ts`; WebP files in `public/photos/heritage/` (720 and 1200 px), descriptions under `heritageGallery` in `src/messages/` |
 | Logo | `public/brand/` (client artwork; `-light` versions for dark backgrounds) |
 | Colours and fonts | the `:root` tokens in `src/app/styles/base.css` |
 | Header, footer, page openings, call to action | `src/components/layout/`, styles in `src/app/styles/chrome.css` |

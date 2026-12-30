@@ -541,6 +541,23 @@
   "text": "Die Adresse hat sich vielleicht bei der Erneuerung der Website geändert. Auf diesen Seiten können Sie gut weiterlesen:",
   "faq": "Häufig gestellte Fragen"
  },
+ "heritageGallery": {
+  "eyebrow": "Fotos",
+  "title": "Momente von *Reisen zu den Wurzeln*",
+  "alts": {
+   "church-group": "Eine Reisegruppe auf der Mauer vor einer farbenfrohen achteckigen Kirche",
+   "stone-steps": "Vier Menschen Arm in Arm vor einer breiten Steintreppe",
+   "lalibela": "Sisay mit Besuchern oberhalb der Felsenkirche des heiligen Georg in Lalibela",
+   "ethiopia-wall": "Sisay mit Besuchern vor einer Wand mit dem Wort Äthiopien in Ge’ez-Schrift",
+   "garden-group": "Eine Reisegruppe vor einem Palastgebäude in einem Garten",
+   "garden-visit": "Sisay mit fünf Besuchern an einem sonnigen Tag vor einem Palastgebäude in einem Garten",
+   "africa-wall": "Sisay mit drei Besuchern neben einer Wand mit einer plastischen Afrikakarte",
+   "painted-church": "Sisay mit drei Besuchern vor den bemalten Türen einer äthiopischen Kirche",
+   "dorze-house": "Besucher vor einem hohen traditionellen Dorze-Haus im Nebel",
+   "family-circle": "Besucher und äthiopische Familien sitzen in einem Hof im Kreis um einen Tisch",
+   "harari-home": "Sisay mit Besuchern in einem traditionellen Harari-Haus, dessen Wände mit Körben und bemalten Schalen bedeckt sind"
+  }
+ },
  "photos": {
   "adoption-documents": {
    "label": "Prüfung von Unterlagen",

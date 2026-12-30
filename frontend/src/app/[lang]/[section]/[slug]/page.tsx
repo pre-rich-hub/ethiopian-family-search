@@ -10,6 +10,7 @@ import Rich from '@/components/ui/Rich';
 import Toc from '@/components/article/Toc';
 import FaqFilter from '@/components/article/FaqFilter';
 import CommonQuestions from '@/components/article/CommonQuestions';
+import HeritageGallery from '@/components/article/HeritageGallery';
 import JsonLd from '@/components/ui/JsonLd';
 import { getFaq, getNav, getPage, getPages, headingsOf, renderMarkdown } from '@/lib/content';
 import { site } from '@/lib/site';
@@ -145,6 +146,8 @@ export default async function ContentPage({ params }: { params: Promise<Params> 
           </div>
         </aside>
       </div>
+
+      {slug === 'heritage-trips' && <HeritageGallery t={t.heritageGallery} />}
 
       {isStart && (
         <section className="section section--sand request" id="request">

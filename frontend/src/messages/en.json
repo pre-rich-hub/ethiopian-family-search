@@ -274,6 +274,23 @@
   "text": "The address may have changed when the site was renewed. These pages are a good place to continue:",
   "faq": "Frequently asked questions"
  },
+ "heritageGallery": {
+  "eyebrow": "Photos",
+  "title": "Moments from *heritage trips*",
+  "alts": {
+   "church-group": "A heritage trip group on the wall in front of a colourful eight-sided church",
+   "stone-steps": "Four people with their arms around each other in front of wide stone steps",
+   "lalibela": "Sisay with visitors above the rock-hewn church of Saint George in Lalibela",
+   "ethiopia-wall": "Sisay with visitors in front of a wall carved with the word Ethiopia in Ge’ez letters",
+   "garden-group": "A heritage trip group outside a palace building in a garden",
+   "garden-visit": "Sisay with five visitors on a sunny day in front of a palace building in a garden",
+   "africa-wall": "Sisay with three visitors beside a wall with a carved map of Africa",
+   "painted-church": "Sisay with three visitors in front of the painted doors of an Ethiopian church",
+   "dorze-house": "Visitors in front of a tall traditional Dorze house in the mist",
+   "family-circle": "Visitors and Ethiopian families seated in a circle around a table in a courtyard",
+   "harari-home": "Sisay with visitors in a traditional Harari home, its walls covered with baskets and painted dishes"
+  }
+ },
  "photos": {
   "adoption-documents": { "label": "Reviewing records", "alt": "Hands with a pen going through old family photographs on a page of notes" },
   "who-we-are": { "label": "A family visit", "alt": "A visiting family and relatives gathered at the doorway of a home in Ethiopia" },
