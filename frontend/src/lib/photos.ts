@@ -43,15 +43,15 @@ function sizeOf(src?: string) {
 }
 
 /**
- * Responsive WebP sources for a photo in public/photos: sm (fits 1000 px), md (fits 1600 px) and lg (full size, up to
- * 2560 px wide). Widths are the files' true widths, so browsers never pick one that is too small. The JPEG itself is
- * the fallback. `npm run photos` makes the WebP files.
+ * Responsive AVIF or WebP sources for a photo in public/photos: sm (fits 1000 px), md (fits 1600 px) and lg (full size,
+ * up to 2560 px wide). Widths are the files' true widths, so browsers never pick one that is too small. The JPEG itself
+ * is the fallback. `npm run photos` makes the files.
  */
-export function srcSetFor(src?: string) {
+export function srcSetFor(src?: string, format: 'webp' | 'avif' = 'webp') {
   const size = sizeOf(src);
   if (!src || !size) return undefined;
   const [w, h] = size;
-  const file = src.slice('/photos/'.length).replace(/\.jpg$/, '.webp');
+  const file = src.slice('/photos/'.length).replace(/\.jpg$/, `.${format}`);
   const fit = (box: number) => Math.round(w * Math.min(1, box / Math.max(w, h)));
   const entries: [string, number][] = [[`/photos/sm/${file}`, fit(1000)], [`/photos/md/${file}`, fit(1600)], [`/photos/lg/${file}`, w]];
   return entries.filter(([, width], i) => i === 0 || width > entries[i - 1][1]).map(([url, width]) => `${url} ${width}w`).join(', ');
@@ -59,11 +59,12 @@ export function srcSetFor(src?: string) {
 
 /**
  * `sizes` for a photo that covers the whole screen. On tall screens the photo is drawn wider than the screen and
- * cropped, so its width follows the screen height. Phones ask for less, to save data: the photo is under a dark wash.
+ * cropped, so its width follows the screen height. Phones and upright tablets ask for less, to save data: their screens
+ * pack far more pixels than the eye can tell apart.
  */
 export function coverSizes(src?: string) {
   const size = sizeOf(src);
   if (!size) return '100vw';
   const r = size[0] / size[1];
-  return `(max-width: 700px) max(100vw, ${(48 * r).toFixed(1)}vh), max(100vw, ${(100 * r).toFixed(1)}vh)`;
+  return `(max-width: 700px) 55vw, (max-height: 500px) 55vw, (max-width: 1100px) and (orientation: portrait) max(60vw, ${(50 * r).toFixed(1)}vh), max(100vw, ${(100 * r).toFixed(1)}vh)`;
 }

@@ -49,5 +49,15 @@ RedirectMatch 301 ^/en/(.+)$ /$1
   </FilesMatch>
 </IfModule>
 `);
+// Names in these folders change whenever the file changes, so browsers may keep them for a year. Separate files, so the
+// live .htaccess in the top folder doesn't need to change.
+for (const dir of ['out/_next/static', 'out/fonts']) {
+  writeFileSync(`${dir}/.htaccess`, `<IfModule mod_headers.c>
+  <FilesMatch ".">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+`);
+}
 execFileSync('zip', ['-qr', '../site-static.zip', '.'], { cwd: 'out' });
 console.log('Ready: site-static.zip');

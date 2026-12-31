@@ -1,8 +1,9 @@
 import Link from 'next/link';
 import Icon from '@/components/ui/Icon';
+import Picture from '@/components/ui/Picture';
 import type { Dict } from '@/lib/dict';
 import { loc, type Lang } from '@/lib/i18n';
-import { coverSizes, srcSetFor, type PagePhoto } from '@/lib/photos';
+import { coverSizes, type PagePhoto } from '@/lib/photos';
 
 type Crumb = { href: string; label: string };
 type Props = {
@@ -24,8 +25,7 @@ export default function PageHero({ lang, t, title, eyebrow, kicker, lede, crumbs
     <section className={`phero phero--${size}${photo?.src ? '' : ' phero--plain'}${title.length > 45 ? ' phero--long' : ''}`}>
       {photo?.src && (
         <div className="phero__bg" aria-hidden="true">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={photo.src} srcSet={srcSetFor(photo.src)} sizes={coverSizes(photo.src)} alt="" fetchPriority="high" decoding="async" style={photo.position ? { objectPosition: photo.position } : undefined} />
+          <Picture cover src={photo.src} sizes={coverSizes(photo.src)} alt="" fetchPriority="high" style={photo.position ? { objectPosition: photo.position } : undefined} />
         </div>
       )}
       <div className="wrap phero__inner">

@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import Icon from '@/components/ui/Icon';
+import Picture from '@/components/ui/Picture';
 import Rich from '@/components/ui/Rich';
 import type { Dict } from '@/lib/dict';
 import { loc, type Lang } from '@/lib/i18n';
 import { site } from '@/lib/site';
-import { srcSetFor } from '@/lib/photos';
 
 type Props = { lang: Lang; t: Dict; photo?: string; closing?: Dict['home']['closing'] };
 
@@ -14,8 +14,7 @@ export default function CtaBand({ lang, t, photo = '/photos/ethiopian-family-sea
     <section className="cta">
       <div className="wrap">
         <div className="cta__card" data-reveal>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="cta__bg" src={photo} srcSet={srcSetFor(photo)} sizes="(min-width: 1320px) 1320px, 100vw" alt="" loading="lazy" decoding="async" />
+          <Picture cover className="cta__bg" src={photo} sizes="(min-width: 1320px) 1320px, (max-width: 700px) 55vw, 100vw" alt="" loading="lazy" />
           <div className="cta__inner">
             <p className="eyebrow eyebrow--light">{t.cta.eyebrow}</p>
             <h2><Rich text={closing?.title ?? t.cta.title} /></h2>

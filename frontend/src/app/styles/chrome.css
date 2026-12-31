@@ -9,13 +9,14 @@
   content: ''; position: absolute; inset: 0 0 -50px; z-index: -1; pointer-events: none;
   background: linear-gradient(to bottom, rgba(10, 22, 28, 0.6), transparent); transition: opacity 0.45s;
 }
-.header.is-solid, .header.is-open {
+.header.is-solid, .menu-open .header {
   background: rgba(255, 252, 247, 0.94); color: var(--ink);
   backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);
   box-shadow: 0 1px 0 var(--line), 0 10px 30px -20px rgba(20, 38, 46, 0.4);
 }
-.header.is-solid::before, .header.is-open::before { opacity: 0; }
+.header.is-solid::before, .menu-open .header::before { opacity: 0; }
 .header.is-hidden { transform: translateY(-100%); }
+.menu-open .header { transform: none; }
 
 .header__bar {
   display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
@@ -23,10 +24,14 @@
   transition: height 0.45s var(--ease);
 }
 .header.is-solid .header__bar { height: 74px; }
+.menu-open .header .header__bar { height: var(--header-h); }
 .header__actions { display: flex; align-items: center; gap: 0.75rem; }
 
 .logo { display: inline-flex; align-items: center; gap: 0.7rem; }
 .logo img { width: auto; }
+/* The header holds both versions of the logo: cream on photos, navy on the solid bar */
+.logo--paper, .header.is-solid .logo--photo, .menu-open .logo--photo { display: none; }
+.header.is-solid .logo--paper, .menu-open .logo--paper { display: inline-flex; }
 .logo__mark { height: 54px; }
 .logo__word { height: 34px; }
 .header.is-solid .logo__mark { height: 46px; }
@@ -68,15 +73,19 @@
   display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%;
   background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.4); color: inherit;
 }
-.header.is-solid .burger, .header.is-open .burger { background: var(--paper); border-color: var(--line-strong); }
+.header.is-solid .burger, .menu-open .header .burger { background: var(--paper); border-color: var(--line-strong); }
 .burger .icon { width: 1.35rem; height: 1.35rem; }
+.burger .icon + .icon, .menu-open .burger .icon { display: none; }
+.menu-open .burger .icon + .icon { display: block; }
+.burger, .lang summary { touch-action: manipulation; }
 @media (min-width: 720px) { .header__cta { display: inline-flex; } }
 @media (min-width: 1280px) { .nav { display: block; } .burger { display: none; } }
 
 /* Menu (smaller screens) */
-.menu { position: fixed; inset: var(--header-h) 0 0; overflow-y: auto; background: var(--bg); color: var(--ink); animation: menu-in 0.45s var(--ease); }
+/* Stays outside .header: a blurred parent would shrink it to nothing in Safari */
+.menu { display: none; position: fixed; inset: var(--header-h) 0 0; z-index: 49; overflow-y: auto; overscroll-behavior: contain; background: var(--bg); color: var(--ink); animation: menu-in 0.45s var(--ease); }
 @keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } }
-.menu[hidden] { display: none; }
+.menu-open .menu { display: block; }
 .menu__inner { display: grid; gap: 2.5rem; padding-block: 1.5rem 6rem; }
 @media (min-width: 900px) { .menu__inner { grid-template-columns: 1.6fr 1fr; } }
 .menu__groups { display: grid; gap: 0.6rem; }
@@ -202,7 +211,7 @@
 }
 .lang summary::-webkit-details-marker { display: none; }
 .lang summary .icon { width: 1.15rem; height: 1.15rem; }
-.header.is-solid .lang summary, .header.is-open .lang summary { background: var(--paper); border-color: var(--line-strong); }
+.header.is-solid .lang summary, .menu-open .header .lang summary { background: var(--paper); border-color: var(--line-strong); }
 /* Bridges the gap to the list, so the menu stays open while the mouse moves down to it */
 .lang[open]::after { content: ''; position: absolute; top: 100%; right: 0; width: 210px; height: 0.7rem; }
 .lang ul {

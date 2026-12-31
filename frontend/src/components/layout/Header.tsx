@@ -11,7 +11,10 @@ import type { Dict } from '@/lib/dict';
 import { loc, stripLang, type Lang } from '@/lib/i18n';
 import { site } from '@/lib/site';
 
-/** Fixed header: transparent over the opening photo, solid once the page scrolls. */
+/**
+ * Fixed header: transparent over the opening photo, solid once the page scrolls. The phone menu is opened by the script in
+ * lib/boot.ts, not by React, so its button works while the page is still loading.
+ */
 export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang: Lang; t: Dict['header']; common: Dict['common'] }) {
   const path = stripLang(usePathname());
   const extras: Record<string, { href: string; label: string }[]> = {
@@ -20,7 +23,6 @@ export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang
       { href: loc(lang, '/blog/'), label: t.blog },
     ],
   };
-  const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   // Dropdown the visitor just clicked in: kept shut until the pointer leaves or focus returns.
@@ -40,26 +42,18 @@ export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => setOpen(false), [path]);
-  useEffect(() => {
-    document.body.classList.toggle('menu-open', open);
-  }, [open]);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
-    document.addEventListener('keydown', onKey);
-    return () => document.removeEventListener('keydown', onKey);
-  }, []);
-
   const current = (href: string) => (path === stripLang(href) ? 'page' : undefined);
   const activeKey = nav.find(
     (s) => path.startsWith(`/${s.key}/`) || (extras[s.key] ?? []).some((l) => path.startsWith(stripLang(l.href))),
   )?.key;
 
   return (
-    <header className={`header${scrolled ? ' is-solid' : ''}${hidden && !open ? ' is-hidden' : ''}${open ? ' is-open' : ''}`}>
+    <>
+    <header className={`header${scrolled ? ' is-solid' : ''}${hidden ? ' is-hidden' : ''}`}>
       <div className="header__bar">
         <Link className="header__logo" href={loc(lang, '/')} aria-label={common.homeLabel}>
-          <Logo tone={scrolled || open ? 'dark' : 'light'} />
+          <Logo tone="light" className="logo--photo" />
+          <Logo tone="dark" className="logo--paper" />
         </Link>
 
         <nav className="nav" aria-label={t.main}>
@@ -101,14 +95,18 @@ export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang
           <Link className="btn btn--amber btn--sm header__cta" href={loc(lang, '/how-it-works/start-a-search/#request')} aria-label={common.startSearch}>
             {common.startShort}
           </Link>
-          <button type="button" className="burger" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
-            <Icon name={open ? 'close' : 'menu'} />
-            <span className="visually-hidden">{open ? t.close : t.menu}</span>
+          <button type="button" className="burger" aria-expanded="false" aria-controls="menu" suppressHydrationWarning>
+            <Icon name="menu" />
+            <Icon name="close" />
+            <span className="visually-hidden">{t.menu}</span>
           </button>
         </div>
       </div>
 
-      <div id="menu" className="menu" hidden={!open} onClick={(e) => (e.target as HTMLElement).closest('a') && setOpen(false)}>
+    </header>
+
+      {/* Beside the header, not inside it: Safari sizes a fixed box to a blurred parent, which left the menu 0 px tall. */}
+      <div id="menu" className="menu">
         <div className="menu__inner wrap">
           <nav aria-label={t.menu} className="menu__groups">
             {nav.map((s, i) => (
@@ -141,6 +139,6 @@ export default function Header({ nav, lang, t, common }: { nav: NavGroup[]; lang
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }

@@ -3,9 +3,9 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Icon from '@/components/ui/Icon';
+import Picture from '@/components/ui/Picture';
 import { fill, loc, type Lang } from '@/lib/i18n';
 import type { Dict } from '@/lib/dict';
-import { srcSetFor } from '@/lib/photos';
 
 export type Phase = { title: string; text: string; detail: string; photo: string; alt: string; icon: 'heart' | 'doc' | 'route' | 'shield' };
 
@@ -32,8 +32,7 @@ export default function ProcessTabs({ phases, lang, t }: { phases: Phase[]; lang
         ))}
       </div>
       <div className="ptabs__panel card" role="tabpanel" id="ptab-panel" aria-labelledby={`ptab-${i}`} key={i}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="ptabs__photo" src={p.photo} srcSet={srcSetFor(p.photo)} sizes="(min-width: 900px) 55vw, 100vw" alt={p.alt} loading="lazy" decoding="async" />
+        <Picture className="ptabs__photo" src={p.photo} sizes="(min-width: 900px) 55vw, (max-width: 700px) 55vw, 100vw" alt={p.alt} loading="lazy" />
         <div className="ptabs__body">
           <span className="badge-icon"><Icon name={p.icon} /></span>
           <p className="ptabs__step">{fill(t.step, { n: i + 1, total: phases.length })}</p>

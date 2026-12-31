@@ -7,6 +7,7 @@ import { useEffect } from 'react';
 export default function Reveal() {
   const path = usePathname();
   useEffect(() => {
+    (window as Window & { efsReady?: boolean }).efsReady = true; // tells lib/boot.ts that the page's scripts work
     const els = [...document.querySelectorAll<HTMLElement>('[data-reveal]:not(.is-in)')];
     if (!('IntersectionObserver' in window)) {
       els.forEach((el) => el.classList.add('is-in'));

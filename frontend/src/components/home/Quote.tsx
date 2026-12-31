@@ -1,5 +1,5 @@
 import type { Dict } from '@/lib/dict';
-import { srcSetFor } from '@/lib/photos';
+import Picture from '@/components/ui/Picture';
 
 /** Full-width photo with a quote. */
 export default function Quote({ t }: { t: Dict }) {
@@ -8,8 +8,7 @@ export default function Quote({ t }: { t: Dict }) {
   return (
     <section className="still">
       <div className="still__bg" aria-hidden="true">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/photos/img-5251.jpg" srcSet={srcSetFor('/photos/img-5251.jpg')} sizes="100vw" alt="" loading="lazy" decoding="async" />
+        <Picture cover src="/photos/img-5251.jpg" sizes="(max-width: 700px) 55vw, 100vw" alt="" loading="lazy" />
       </div>
       <div className="wrap still__inner">
         <blockquote data-reveal>

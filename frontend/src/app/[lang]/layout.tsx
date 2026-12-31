@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource-variable/newsreader/opsz.css';
-import '@fontsource-variable/newsreader/opsz-italic.css';
-import '@fontsource-variable/hanken-grotesk/index.css';
+import '../styles/fonts.css';
 import '../styles/base.css';
 import '../styles/chrome.css';
 import '../styles/home.css';
@@ -12,6 +10,7 @@ import Footer from '@/components/layout/Footer';
 import JsonLd from '@/components/ui/JsonLd';
 import Reveal from '@/components/ui/Reveal';
 import WhatsAppFloat from '@/components/layout/WhatsAppFloat';
+import { bootScript } from '@/lib/boot';
 import { getNav } from '@/lib/content';
 import { fromParams, getDict } from '@/lib/dict';
 import { isLang, languages } from '@/lib/i18n';
@@ -42,8 +41,9 @@ export default async function RootLayout({ children, params }: { children: React
   return (
     <html lang={lang} suppressHydrationWarning>
       <head>
-        {/* Marks the page as running JavaScript so scroll reveals can start hidden. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <link rel="preload" href="/fonts/newsreader-1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonts/hanken-grotesk-1.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
       <body>
         <JsonLd graph={siteGraph(lang, t)} />

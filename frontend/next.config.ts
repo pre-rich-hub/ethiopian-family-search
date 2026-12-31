@@ -8,7 +8,8 @@ const nextConfig: NextConfig = {
   ...(isStatic && { output: 'export' as const }),
   trailingSlash: true,
   turbopack: { root: __dirname },
-  experimental: { globalNotFound: true },
+  // inlineCss: the styles travel inside each page, so phones on slow networks can draw it without waiting for a second file.
+  experimental: { globalNotFound: true, inlineCss: true },
   // Every page lives under src/app/[lang]. English addresses have no prefix, so they are mapped to /en/ here.
   async rewrites() {
     if (isStatic) return [];

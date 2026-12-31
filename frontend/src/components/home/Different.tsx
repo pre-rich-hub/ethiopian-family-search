@@ -13,7 +13,7 @@ export default function Different({ lang, t }: { lang: Lang; t: Dict }) {
   return (
     <section className="section different">
       <div className="wrap different__grid">
-        <Photo src="/photos/img-2150.jpg" alt={t.photos['our-journey'].alt} label="" className="different__photo" sizes="(min-width: 1000px) 50vw, 100vw" />
+        <Photo src="/photos/img-2150.jpg" alt={t.photos['our-journey'].alt} label="" className="different__photo" sizes="(min-width: 1000px) 50vw, (max-width: 700px) 55vw, 100vw" />
         <div>
           <p className="eyebrow" data-reveal>{h.different.eyebrow}</p>
           <h2 data-reveal="2"><Rich text={h.different.title} /></h2>

@@ -5,7 +5,9 @@ import { useEffect, useRef } from 'react';
 import Icon from '@/components/ui/Icon';
 import { languages, loc, stripLang, type Lang } from '@/lib/i18n';
 
-const byMouse = (e: { nativeEvent: Event }) => (e.nativeEvent as PointerEvent).pointerType === 'mouse';
+// Safari can report a finger tap as a "mouse" click, so the device itself must also be able to hover.
+const byMouse = (e: { nativeEvent: Event }) =>
+  (e.nativeEvent as PointerEvent).pointerType === 'mouse' && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
 /** Language menu in the header: opens on hover with a mouse, on tap or Enter otherwise. Each choice opens the same page in that language. */
 export default function LangSwitch({ lang, label }: { lang: Lang; label: string }) {
@@ -35,7 +37,7 @@ export default function LangSwitch({ lang, label }: { lang: Lang; label: string 
       onPointerLeave={(e) => { if (byMouse(e)) e.currentTarget.open = false; }}
     >
       {/* With a mouse the menu is already open from hovering, so a click must not close it again. */}
-      <summary onClick={(e) => { if (byMouse(e)) e.preventDefault(); }} aria-label={`${label}: ${lang.toUpperCase()}, ${current.name}`}>
+      <summary onClick={(e) => { if (byMouse(e) && e.detail > 0) e.preventDefault(); }} aria-label={`${label}: ${lang.toUpperCase()}, ${current.name}`}>
         <Icon name="globe" /> <span>{lang.toUpperCase()}</span>
       </summary>
       <ul>

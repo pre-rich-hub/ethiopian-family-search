@@ -7,7 +7,8 @@
  * People who ask for reduced motion see the first photo, still.
  */
 import { useEffect, useRef, useState } from 'react';
-import { coverSizes, srcSetFor } from '@/lib/photos';
+import Picture from '@/components/ui/Picture';
+import { coverSizes } from '@/lib/photos';
 
 export type Slide = { src: string; alt: string; move: 'push' | 'pull' | 'left' | 'right' | 'up'; focus: string };
 
@@ -56,15 +57,13 @@ export default function HeroSlideshow({ slides }: { slides: Slide[] }) {
             aria-hidden={i !== index}
           >
             {i < ready && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
+              <Picture
+                cover
                 ref={(el) => { images.current[i] = el; }}
                 src={s.src}
-                srcSet={srcSetFor(s.src)}
                 sizes={coverSizes(s.src)}
                 alt={s.alt}
                 fetchPriority={i === 0 ? 'high' : undefined}
-                decoding="async"
                 style={{ objectPosition: s.focus, transformOrigin: s.focus }}
               />
             )}
